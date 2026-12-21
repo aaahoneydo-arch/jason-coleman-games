@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aaahoneydo-arch.github.io/jason-coleman-games/sitemap.xml

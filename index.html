@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jason Coleman Games — Indie Games, Game Kits, Engines & Asset Vaults</title>
+<meta name="description" content="Jason Coleman Games: 185+ published projects on itch.io — Jay's Arcade with 401 games, 310+ source-code game kits & engines for Godot 4, Unity and HTML5, massive art, sound and 3D asset vaults, and the All-Access Lifetime Pass. Winter Sale: 50% off storewide until January 5, 2027.">
+<meta name="keywords" content="indie games, game development kits, Godot 4 kits, Unity kits, HTML5 games, game assets, sprite packs, 3D models, game SFX, itch.io, Jay's Arcade, All-Access Lifetime Pass, Jason Coleman">
+<meta name="author" content="Jason Coleman">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://aaahoneydo-arch.github.io/jason-coleman-games/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jason Coleman Games">
+<meta property="og:title" content="Jason Coleman Games — Indie Games, Game Kits, Engines & Asset Vaults">
+<meta property="og:description" content="401 games in one arcade. 310+ source-code kits & engines. 70,000+ images, 30,000+ sounds, 2,800+ 3D models. One indie studio, one All-Access Lifetime Pass.">
+<meta property="og:url" content="https://aaahoneydo-arch.github.io/jason-coleman-games/">
+<meta property="og:image" content="https://aaahoneydo-arch.github.io/jason-coleman-games/assets/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Jason Coleman Games — Indie Games, Game Kits, Engines & Asset Vaults">
+<meta name="twitter:description" content="185+ projects on itch.io: Jay's Arcade (401 games), 310+ game kits & engines, huge asset vaults, one Lifetime Pass. Winter Sale 50% off until Jan 5.">
+<meta name="twitter:image" content="https://aaahoneydo-arch.github.io/jason-coleman-games/assets/hero.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🕹️</text></svg>">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Jason Coleman Games and Development",
+  "url": "https://jasonc101.itch.io",
+  "sameAs": [
+    "https://jasonc101.itch.io",
+    "https://www.youtube.com/@jasontvyoutube",
+    "https://www.reddit.com/r/jasoncolemangames",
+    "https://www.urbanclothesmarket.com/books/"
+  ],
+  "founder": { "@type": "Person", "name": "Jason Coleman" },
+  "description": "Indie game studio publishing games, source-code game kits, engines and asset vaults on itch.io."
+}
+</script>
+<style>
+  :root{
+    --bg:#070a14; --bg2:#0b1020; --panel:#101830; --panel2:#0d1428;
+    --gold:#f5b942; --gold2:#ffd97a; --teal:#2dd4bf; --violet:#8b7cf6;
+    --text:#eef1ff; --muted:#a7b0d0; --line:#22305c;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--text);font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;line-height:1.6}
+  a{color:var(--teal);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+  /* NAV */
+  nav{position:sticky;top:0;z-index:50;background:rgba(7,10,20,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;gap:26px;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+  .brand{font-weight:800;font-size:1.15rem;letter-spacing:.06em;color:var(--text)}
+  .brand span{color:var(--gold)}
+  nav .links{display:flex;gap:20px;flex-wrap:wrap;margin-left:auto;font-size:.95rem}
+  nav .links a{color:var(--muted)}
+  nav .links a:hover{color:var(--gold2);text-decoration:none}
+  .btn{display:inline-block;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#231a02;font-weight:700;padding:11px 22px;border-radius:10px;border:0;box-shadow:0 4px 18px rgba(245,185,66,.35)}
+  .btn:hover{text-decoration:none;filter:brightness(1.07)}
+  .btn.ghost{background:transparent;color:var(--gold2);border:1px solid var(--gold);box-shadow:none}
+  .btn.small{padding:8px 16px;font-size:.92rem}
+  /* HERO */
+  header.hero{position:relative;background:#000 url('assets/hero.jpg') center/cover no-repeat}
+  header.hero .shade{background:linear-gradient(180deg,rgba(7,10,20,.55),rgba(7,10,20,.88) 78%,var(--bg));padding:96px 0 70px}
+  .kicker{color:var(--teal);font-weight:700;letter-spacing:.22em;text-transform:uppercase;font-size:.8rem}
+  h1{font-size:clamp(2.4rem,6vw,4.3rem);line-height:1.05;margin:14px 0 10px;font-weight:900;letter-spacing:.01em}
+  h1 .gold{color:var(--gold)}
+  .tagline{font-size:clamp(1.05rem,2.4vw,1.35rem);color:#d7ddf5;max-width:760px}
+  .cta-row{display:flex;gap:14px;flex-wrap:wrap;margin:28px 0 8px}
+  .sale-banner{margin-top:22px;display:inline-block;background:rgba(245,185,66,.12);border:1px solid var(--gold);color:var(--gold2);padding:8px 16px;border-radius:999px;font-weight:600;font-size:.95rem}
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:44px 0 4px}
+  .stat{background:rgba(16,24,48,.85);border:1px solid var(--line);border-radius:14px;padding:16px 18px;text-align:center}
+  .stat b{display:block;font-size:1.55rem;color:var(--gold2)}
+  .stat span{color:var(--muted);font-size:.88rem}
+  /* SECTIONS */
+  section{padding:64px 0 8px}
+  h2{font-size:clamp(1.7rem,3.6vw,2.4rem);font-weight:850;margin-bottom:8px}
+  h2 .gold{color:var(--gold)}
+  .sub{color:var(--muted);max-width:820px;margin-bottom:30px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s ease,border-color .15s ease}
+  .card:hover{transform:translateY(-4px);border-color:var(--gold)}
+  .card img{width:100%;aspect-ratio:630/500;object-fit:cover;display:block}
+  .card .body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .card h3{font-size:1.06rem;line-height:1.3}
+  .card p{color:var(--muted);font-size:.93rem;flex:1}
+  .card .go{font-weight:700;color:var(--gold2)}
+  .feature{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+  @media (max-width:820px){.feature{grid-template-columns:1fr}}
+  .feature .card img{aspect-ratio:16/9}
+  .price{color:var(--teal);font-weight:700}
+  .price s{color:var(--muted);font-weight:400}
+  .wide-img{width:100%;border-radius:16px;border:1px solid var(--line);display:block}
+  .dev-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+  .dev{background:var(--panel2);border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:12px;padding:18px 20px}
+  .dev h3{margin-bottom:6px;font-size:1.05rem}
+  .dev p{color:var(--muted);font-size:.94rem}
+  .dev .status{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--bg);background:var(--teal);border-radius:999px;padding:2px 10px;margin-bottom:10px}
+  .dev .status.soon{background:var(--violet);color:#fff}
+  footer{margin-top:70px;border-top:1px solid var(--line);background:var(--bg2);padding:38px 0 46px;color:var(--muted);font-size:.94rem}
+  footer .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:24px}
+  footer h4{color:var(--text);margin-bottom:10px}
+  footer li{list-style:none;margin:5px 0}
+  .fine{margin-top:26px;font-size:.82rem;color:#6d7799}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="brand">JASON COLEMAN <span>GAMES</span></div>
+    <div class="links">
+      <a href="#featured">Featured</a>
+      <a href="#kits">Game Kits</a>
+      <a href="#vaults">Asset Vaults</a>
+      <a href="#in-development">In Development</a>
+      <a href="#guides">Free Guides</a>
+      <a href="https://jasonc101.itch.io">itch.io Store</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="shade">
+    <div class="wrap">
+      <div class="kicker">Indie Games • Game Kits • Engines • Asset Vaults</div>
+      <h1>One Studio.<br><span class="gold">401 Games.</span> Everything a Game Dev Could Want.</h1>
+      <p class="tagline">Jason Coleman Games builds finished, commercial-ready games and the tools to make your own — source-code kits and engines for Godot 4, Unity and HTML5, plus enormous vaults of art, sound and 3D models. Every product lives on itch.io, and every single one is included in the All-Access Lifetime Pass.</p>
+      <div class="cta-row">
+        <a class="btn" href="https://jasonc101.itch.io/all-access-lifetime-pass-every-game-kit">Get the All-Access Lifetime Pass</a>
+        <a class="btn ghost" href="https://jasonc101.itch.io">Browse the itch.io Store</a>
+      </div>
+      <div class="sale-banner">❄️ Winter Sale — 50% off storewide until January 5, 2027, 1:00 PM ET</div>
+      <div class="stats">
+        <div class="stat"><b>185</b><span>published projects on itch.io</span></div>
+        <div class="stat"><b>401</b><span>games inside Jay's Arcade</span></div>
+        <div class="stat"><b>310+</b><span>game kits &amp; engines with source</span></div>
+        <div class="stat"><b>70,000+</b><span>images &amp; art files</span></div>
+        <div class="stat"><b>30,000+</b><span>sounds &amp; music files</span></div>
+        <div class="stat"><b>2,800+</b><span>3D models</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="featured">
+  <div class="wrap">
+    <h2>Featured <span class="gold">Releases</span></h2>
+    <p class="sub">The two flagships. Buy either one on itch.io — or get both, and literally everything else, in the Pass.</p>
+    <div class="feature">
+      <article class="card">
+        <img src="assets/pass-cover.jpg" alt="All-Access Lifetime Pass — every game, kit and asset vault by Jason Coleman">
+        <div class="body">
+          <h3>All-Access Lifetime Pass — Everything, Forever</h3>
+          <p>Want everything? The Pass includes Jay's Arcade, all 310+ kits &amp; engines, 70,000+ images, 30,000+ sounds, 2,800+ 3D models, music, voice packs and <strong>every future release</strong> — one price, yours for life.</p>
+          <p class="price"><s>$29.99</s> $14.99 in the Winter Sale</p>
+          <a class="go" href="https://jasonc101.itch.io/all-access-lifetime-pass-every-game-kit">Get the Pass on itch.io →</a>
+        </div>
+      </article>
+      <article class="card">
+        <img src="assets/arcade.jpg" alt="Jay's Arcade — a walkable 2.5D arcade with 401 original games">
+        <div class="body">
+          <h3>Jay's Arcade — 401 Games in One Walkable Arcade</h3>
+          <p>Stroll a 2.5D arcade floor across 9 themed wings, or launch any of the 401 original games in one click. 804 achievements, daily challenges, a patron creator, and big updates landing constantly — now at v36.0, "The Big Art Pass." Early Access: buy once, get every future game free.</p>
+          <p class="price">$1.49 in the Winter Sale</p>
+          <a class="go" href="https://jasonc101.itch.io/jays-arcade">Play Jay's Arcade on itch.io →</a>
+        </div>
+      </article>
+    </div>
+    <p style="margin-top:22px"><img class="wide-img" src="assets/pass-contact.jpg" alt="A sample of the art, sprites, scenes and models inside the All-Access Lifetime Pass"></p>
+  </div>
+</section>
+
+<section id="kits">
+  <div class="wrap">
+    <h2>Game Kits &amp; <span class="gold">Engines</span></h2>
+    <p class="sub">Complete, source-code game kits — learn from them, customize them, ship them as your own. Every kit ships with a playable browser build and is included in the <a href="https://jasonc101.itch.io/all-access-lifetime-pass-every-game-kit">All-Access Lifetime Pass</a>. These are the newest additions:</p>
+    <div class="grid">
+      <article class="card"><img src="assets/kit-SurvivorsArenaKit.jpg" alt="Survivors Arena Kit cover"><div class="body"><h3>Survivors Arena Kit</h3><p>A complete survivors-style arena game kit — waves, upgrades and chaos, ready to reskin and ship.</p><a class="go" href="https://jasonc101.itch.io/all-access-lifetime-pass-every-game-kit">Included in the Pass →</a></div></article>
+      <article class="card"><img src="assets/kit-TowerDefenseKit.jpg" alt="Tower Defense Kit cover"><div class="body"><h3>Tower Defense Kit</h3><p>Full tower-defense framework with level editor, towers, enemy waves and autotile support.</p><a class="go" href="https://jasonc101.itch.io/all-access-lifetime-pass-every-game-kit">Included in the Pass →</a></div></article>
+      <article class="card"><img src="assets/kit-DeckbuilderKit.jpg" alt="Deckbuilder Kit cover"><div class="body"><h3>Deckbuilder Kit</h3><p>Cards, decks, relics and turn-based battles — a roguelike deckbuilder foundation with source.</p><a class="go" href="https://jasonc101.itch.io/all-access-lifetime-pass-every-game-kit">Included in the Pass →</a></div></article>
+      <article class="card"><img src="assets/kit-CozyFarmingKit.jpg" alt="Cozy Farming Sim Kit cover"><div class="body"><h3>Cozy Farming Sim Kit</h3><p>Crops, seasons and small-town charm — build your own cozy farming game on a working sim.</p><a class="go" href="https://jasonc101.itch.io/all-access-lifetime-pass-every-game-kit">Included in the Pass →</a></div></article>
+      <article class="card"><img src="assets/kit-CyberpunkNetrunnerBreachKit.jpg" alt="Cyberpunk Netrunner Breach Kit cover"><div class="body"><h3>Cyberpunk Netrunner Breach Kit</h3><p>Neon hacking, breaches and megacorp runs — a cyberpunk action kit with full source.</p><a class="go" href="https://jasonc101.itch.io/all-access-lifetime-pass-every-game-kit">Included in the Pass →</a></div></article>
+      <article class="card"><img src="assets/kit-GothicVampireSanctumKit.jpg" alt="Gothic Vampire Sanctum Kit cover"><div class="body"><h3>Gothic Vampire Sanctum Kit</h3><p>Candles, crypts and creatures of the night — a gothic horror game kit dripping with atmosphere.</p><a class="go" href="https://jasonc101.itch.io/all-access-lifetime-pass-every-game-kit">Included in the Pass →</a></div></article>
+      <article class="card"><img src="assets/kit-SteampunkAirshipSkyMerchantKit.jpg" alt="Steampunk Airship Sky Merchant Kit cover"><div class="body"><h3>Steampunk Airship Sky Merchant Kit</h3><p>Trade routes, sky ports and brass airships — a steampunk merchant adventure kit.</p><a class="go" href="https://jasonc101.itch.io/all-access-lifetime-pass-every-game-kit">Included in the Pass →</a></div></article>
+      <article class="card"><img src="assets/kit-AncientMythOdysseyKit.jpg" alt="Ancient Myth Odyssey Kit cover"><div class="body"><h3>Ancient Myth Odyssey Kit</h3><p>Gods, monsters and legendary quests — an ancient-myth adventure kit with source included.</p><a class="go" href="https://jasonc101.itch.io/all-access-lifetime-pass-every-game-kit">Included in the Pass →</a></div></article>
+    </div>
+    <p style="margin-top:24px"><a class="btn small" href="https://jasonc101.itch.io">See all 310+ kits &amp; engines on itch.io</a></p>
+  </div>
+</section>
+
+<section id="vaults">
+  <div class="wrap">
+    <h2>Asset <span class="gold">Vaults</span></h2>
+    <p class="sub">Art, audio, video and 3D — the raw material of a hundred games, organized into packs and vaults. Everything below is on itch.io and inside the Pass.</p>
+    <div class="grid">
+      <article class="card"><img src="assets/retro-cover.jpg" alt="Retro Pixel Vault — retro SFX pack cover"><div class="body"><h3>Retro Pixel Vault</h3><p>Sixteen retro packs in one vault: SFX, pixel icons, seamless textures, UI kits and a playable game. Try the interactive package explorer right on the page.</p><a class="go" href="https://jasonc101.itch.io/retro-pixel-chiptune-16pack-mega-vault">Open the Vault →</a></div></article>
+      <article class="card"><img src="assets/mechs.jpg" alt="Modular mechs and walkers — 3D model pack cover"><div class="body"><h3>3D Model Vaults</h3><p>2,800+ low-poly 3D models across themed vaults — mechs, medieval towns, pirate ships, wasteland vehicles, dungeons and more.</p><a class="go" href="https://jasonc101.itch.io">Browse 3D packs on itch.io →</a></div></article>
+      <article class="card"><img src="assets/retro-shot.jpg" alt="Orbit Hopper gameplay screenshot from the Retro Pixel Vault"><div class="body"><h3>Cinematic Video Packs</h3><p>AI-generated cinematic clip packs for games, trailers and scenes — battles and sieges, sci-fi and cyberpunk, workshops and adventure, plus a 92-clip Mega Bundle.</p><a class="go" href="https://jasonc101.itch.io/battles-sieges-and-fantasy-realms-video-pack">Watch the Battles pack →</a> <a class="go" href="https://jasonc101.itch.io/sci-fi-cyber-and-space-video-pack">Sci-Fi &amp; Space pack →</a> <a class="go" href="https://jasonc101.itch.io/craft-workshop-and-adventure-video-pack">Craft &amp; Adventure pack →</a></div></article>
+      <article class="card"><img src="assets/pass-contact.jpg" alt="Sprites, scenes and textures from the asset vaults"><div class="body"><h3>Sprite, Scene &amp; Sound Vaults</h3><p>Painted backgrounds, animated living scenes, transparent sprites, tilesets, UI skins, music tracks and SFX libraries — tens of thousands of files, all searchable on the store.</p><a class="go" href="https://jasonc101.itch.io">Explore the vaults →</a></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="in-development">
+  <div class="wrap">
+    <h2>In <span class="gold">Development</span></h2>
+    <p class="sub">This studio ships every day. Here's what's on the workbench right now:</p>
+    <div class="dev-list">
+      <div class="dev"><span class="status">Live &amp; Updating</span><h3>Jay's Arcade — v36.0 and beyond</h3><p>The Big Art Pass is live: 26 games repainted with hand-painted scenes, painted screen styles across 18 more, and the best games moved up front. New wings, games and polish land in update after update — Early Access owners get it all free.</p></div>
+      <div class="dev"><span class="status">In Production</span><h3>The Kit Pipeline</h3><p>New source-code kits are built, tested and packaged every week, then folded into host collections and the All-Access Pass — most recently an RPG Skill Tree Forge Kit for Godot 4. The vault never stops growing.</p></div>
+      <div class="dev"><span class="status soon">Coming 2027</span><h3>A New Flagship Game</h3><p>A brand-new, full-scale game is in active development behind closed doors. No spoilers yet — the reveal lands in 2027, and Pass owners will hear about it first.</p></div>
+      <div class="dev"><span class="status soon">Coming Soon</span><h3>Free Game-Dev Guides Library</h3><p>Twenty-four complete beginner guides — Godot, Unity, Unreal, Blender, pixel art, game audio, publishing and more — being prepared as a free library for new developers on itch.io.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="guides">
+  <div class="wrap">
+    <h2>Learn to Make <span class="gold">Games</span></h2>
+    <p class="sub">New to game development? Start with the kits — every one is a working game you can open, study and rebuild — and watch the narrated build-alongs and book breakdowns on JasonTV. The free guides library joins them on itch.io soon.</p>
+    <div class="cta-row">
+      <a class="btn" href="https://www.youtube.com/@jasontvyoutube">Watch JasonTV on YouTube</a>
+      <a class="btn ghost" href="https://jasonc101.itch.io">Start with a kit on itch.io</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>Jason Coleman Games</h4>
+        <ul>
+          <li><a href="https://jasonc101.itch.io">itch.io Store — all 185 projects</a></li>
+          <li><a href="https://jasonc101.itch.io/all-access-lifetime-pass-every-game-kit">All-Access Lifetime Pass</a></li>
+          <li><a href="https://jasonc101.itch.io/jays-arcade">Jay's Arcade — 401 Games</a></li>
+          <li><a href="https://www.reddit.com/r/jasoncolemangames">r/jasoncolemangames</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>More from Jason Coleman</h4>
+        <ul>
+          <li><a href="https://www.urbanclothesmarket.com/books/">Books — 32 published novels</a></li>
+          <li><a href="https://www.youtube.com/@jasontvyoutube">JasonTV on YouTube</a></li>
+          <li><a href="https://www.urbanclothesmarket.com/">Urban Clothes Market — merch</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Why itch.io?</h4>
+        <p>Every game, kit and pack is sold and delivered through itch.io — instant downloads, free updates, and bundle sales like the Winter Sale (50% off until January 5, 2027). This site is the showcase; itch.io is the store.</p>
+      </div>
+    </div>
+    <p class="fine">© 2026 Jason Coleman Games and Development. All product names and artwork are property of their respective listings on itch.io. Prices shown reflect the Winter Sale and may change — the itch.io page always has the current price.</p>
+  </div>
+</footer>
+
+</body>
+</html>
