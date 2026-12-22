@@ -1,8 +1,5 @@
-# Jason Coleman Games — Showcase Site
+# Jason Coleman Games
 
-The official showcase site for **Jason Coleman Games and Development**: indie games, source-code game kits & engines, and asset vaults, all sold on itch.io.
+The website for my game kits, art, sound and tools: https://aaahoneydo-arch.github.io/jason-coleman-games/
 
-**Live:** https://aaahoneydo-arch.github.io/jason-coleman-games/
-**Store:** https://jasonc101.itch.io
-
-Every product link on this site points to its itch.io page, where purchases and downloads are handled.
+Everything is sold on itch.io: https://jasonc101.itch.io
