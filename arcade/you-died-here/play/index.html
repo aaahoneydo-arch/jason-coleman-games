@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="description" content="One skeleton, one button, a new graveyard every night. Your stones stay where you fell, with your epitaph on them.">
+<meta name="theme-color" content="#0b1f26">
+<title>You Died Here</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="game.css">
+<style>html,body{background:#0b1f26}</style>
+</head>
+<body>
+    <canvas id="scene" tabindex="0" aria-label="You Died Here: tap or press space to jump, hold to jump higher"></canvas>
+    <div id="page"></div>
+    <div id="loading">
+      <svg viewBox="0 0 120 120" aria-hidden="true">
+        <path d="M30 108V52c0-22 14-36 30-36s30 14 30 36v56z" fill="#1d3f49" />
+        <path d="M37 108V53c0-18 11-30 23-30s23 12 23 30v55z" fill="#275560" />
+        <path d="M57 38h6v11h10v6H63v22h-6V55H47v-6h10z" fill="#0b1f26" />
+        <path d="M14 108h92l4 8H10z" fill="#16323b" />
+        <g class="spade"><path d="M88 34h5v40l9 2-2 14-9.500 10-9.500-10-2-14 9-2z" fill="#ff9a35" /></g>
+      </svg>
+      <p>digging</p>
+    </div>
+<script src="game.js" defer></script>
+</body>
+</html>
