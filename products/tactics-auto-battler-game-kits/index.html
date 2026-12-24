@@ -26,7 +26,7 @@
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../assets/icon-180.png">
 <link rel="preload" href="../../assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<script type="application/ld+json" id="ld">{"@context":"https://schema.org","@graph":[{"@type":"Product","name":"Tactics and Auto-Battler Kits","sku":"tactics-kits","description":"Seven kits with source: a tactics RPG, a mech squad, a giant monster defense, a robot arena, an auto-battler, a grid engine and 45 logic games.","image":["https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/tactics-kits/01.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/tactics-kits/02.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/tactics-kits/03.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/tactics-kits/04.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/tactics-kits/05.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/tactics-kits/06.webp"],"url":"https://aaahoneydo-arch.github.io/jason-coleman-games/products/tactics-auto-battler-game-kits/","brand":{"@type":"Brand","name":"Jason Coleman Games"},"offers":{"@type":"Offer","url":"https://jasonc101.itch.io/tactics-auto-battler-game-kits","priceCurrency":"USD","price":"7.49","availability":"https://schema.org/InStock","priceValidUntil":"2027-01-05"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aaahoneydo-arch.github.io/jason-coleman-games/"},{"@type":"ListItem","position":2,"name":"Complete game kits","item":"https://aaahoneydo-arch.github.io/jason-coleman-games/#kits"},{"@type":"ListItem","position":3,"name":"Tactics and Auto-Battler Kits","item":"https://aaahoneydo-arch.github.io/jason-coleman-games/products/tactics-auto-battler-game-kits/"}]}]}</script>
+<script type="application/ld+json" id="ld">{"@context":"https://schema.org","@graph":[{"@type":"Product","name":"Tactics and Auto-Battler Kits","sku":"tactics-kits","description":"Seven kits with source: a tactics RPG, a mech squad, a giant monster defense, a robot arena, an auto-battler, a grid engine and 45 logic games.","image":["https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/tactics-kits/01.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/tactics-kits/02.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/tactics-kits/03.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/tactics-kits/04.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/tactics-kits/05.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/tactics-kits/06.webp"],"url":"https://aaahoneydo-arch.github.io/jason-coleman-games/products/tactics-auto-battler-game-kits/","brand":{"@type":"Brand","name":"Jason Coleman Games"},"offers":{"@type":"Offer","url":"https://jasonc101.itch.io/tactics-auto-battler-game-kits","priceCurrency":"USD","price":"4.99","availability":"https://schema.org/InStock","priceValidUntil":"2027-01-05"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aaahoneydo-arch.github.io/jason-coleman-games/"},{"@type":"ListItem","position":2,"name":"Complete game kits","item":"https://aaahoneydo-arch.github.io/jason-coleman-games/#kits"},{"@type":"ListItem","position":3,"name":"Tactics and Auto-Battler Kits","item":"https://aaahoneydo-arch.github.io/jason-coleman-games/products/tactics-auto-battler-game-kits/"}]}]}</script>
 <style>
 @font-face{font-family:Archivo;src:url(../../assets/fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
 :root{--ground:#eaf0ee;--ink:#1d2226;--soft:#4b555b;--gold:#f2ad3b;--gold-text:#ffc866;--grass:#17643f;--dark:#1d2226;--dark-soft:#c3ccd0;--dark-rule:#56626a;--gutter:clamp(1.125rem,4vw,3.5rem)}
@@ -188,6 +188,25 @@ body{font-size:1rem}
 .card h3{margin-top:-.1rem}
 }
 @media (prefers-reduced-motion:reduce){html,.track{scroll-behavior:auto}}
+
+.pix{padding:clamp(2.75rem,6vw,4.5rem) var(--gutter) 0}
+.pix h2{font-size:clamp(1.45rem,1.2rem + .9vw,1.95rem)}
+.pix>p{color:var(--soft);margin:.4rem 0 1.25rem;max-width:42rem}
+.pix ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(11rem,1fr));gap:.6rem;grid-auto-flow:dense}
+.pix li a{display:block;height:100%;background:#2b3136;cursor:zoom-in}
+.pix li.w{grid-column:span 2}
+.pix img{width:100%;height:100%;object-fit:cover;aspect-ratio:1}
+.pix .w img{aspect-ratio:2/1}
+.pix .s img{object-fit:contain;padding:.6rem}
+.pix a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.pix-view{border:0;padding:0;margin:0;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;background:#12161a;color:#fff}
+.pix-view[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.pix-view img{width:100%;height:100%;object-fit:contain}
+.pix-view button{border:0;background:none;color:#fff;font:inherit;min-width:3.25rem;min-height:3.25rem;padding:0 1rem;cursor:pointer}
+.pix-view button:hover{background:var(--gold);color:var(--ink)}
+.pix-view div{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.demo{display:block;text-align:center;font-weight:680;border:2px solid var(--ink);padding:.8rem 1.3rem;text-decoration:none}
+.demo:hover{background:var(--ink);color:var(--ground)}
 </style>
 </head>
 <body>
@@ -228,7 +247,7 @@ body{font-size:1rem}
 </section>
 <div class="buy">
 <p class="what">Seven kits and games: grid combat, mech arenas, a tactics RPG and 45 small logic games.</p>
-<p class="price"><span data-price="tactics-kits"><s><span class="vh">Normal price </span>$14.99</s> <b><span class="vh">Sale price </span>$7.49</b></span></p>
+<p class="price"><span data-price="tactics-kits"><s><span class="vh">Normal price </span>$9.99</s> <b><span class="vh">Sale price </span>$4.99</b></span></p>
 <p class="until" data-sale>Winter sale, 50% off until 5 January 2027, 1 pm ET.</p>
 <a class="btn main" href="https://jasonc101.itch.io/tactics-auto-battler-game-kits" data-link="tactics-kits">Buy on itch.io</a>
 <p class="small">You pay and download on itch.io.</p>
@@ -255,8 +274,12 @@ body{font-size:1rem}
 <section><h2>What you may do with it</h2><p>Use it in as many of your own free and paid games as you like, client work too, with no royalties. Please do not resell or share the files themselves. The licence file in the download has the exact terms. Made with AI tools, like everything I make.</p></section>
 </div>
 </div>
+<section class="pix" aria-labelledby="h-pix"><h2 id="h-pix">More pictures from Tactics and Auto-Battler Kits</h2><p>1 more pictures of what is in the pack, in small web size. Click one to enlarge it.</p>
+<ul>
+<li class="w"><a href="../../assets/p/tactics-kits/more/tactics-and-auto-battler-kits-01.webp"><img src="../../assets/p/tactics-kits/more/tactics-and-auto-battler-kits-01-s.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Tactics and Auto-Battler Kits, picture 1"></a></li>
+</ul></section>
 <section class="end dark" aria-label="Buy Tactics and Auto-Battler Kits">
-<div><h2>Tactics and Auto-Battler Kits</h2><p class="price"><span data-price="tactics-kits"><s><span class="vh">Normal price </span>$14.99</s> <b><span class="vh">Sale price </span>$7.49</b></span></p></div>
+<div><h2>Tactics and Auto-Battler Kits</h2><p class="price"><span data-price="tactics-kits"><s><span class="vh">Normal price </span>$9.99</s> <b><span class="vh">Sale price </span>$4.99</b></span></p></div>
 <div class="acts"><a class="btn main" href="https://jasonc101.itch.io/tactics-auto-battler-game-kits" data-link="tactics-kits">Buy on itch.io</a><a href="../all-access-pass/">Or get every pack with the All-Access Pass</a></div>
 </section>
 </article>
@@ -266,17 +289,17 @@ body{font-size:1rem}
 <img src="../../assets/covers/rts-4x-kits-s.webp" srcset="../../assets/covers/rts-4x-kits-s.webp 315w, ../../assets/covers/rts-4x-kits.webp 630w" sizes="(max-width:40rem) 116px, (max-width:64rem) 30vw, 31vw" width="630" height="500" loading="lazy" decoding="async" alt="Two small armies and a hex map">
 <div><h3><a href="../../products/rts-4x-game-kits/">RTS and 4X Game Kits</a></h3>
 <p class="line">One full strategy game, plus kits for unit formations, economy and hex diplomacy.</p>
-<p class="row"><span class="price" data-price="rts-4x-kits"><s><span class="vh">Normal price </span>$14.99</s> <b><span class="vh">Sale price </span>$7.49</b></span> <a class="store" href="https://jasonc101.itch.io/rts-4x-game-kits" data-link="rts-4x-kits" aria-label="RTS and 4X Game Kits on itch.io">On itch.io</a></p></div></li>
+<p class="row"><span class="price" data-price="rts-4x-kits"><s><span class="vh">Normal price </span>$9.99</s> <b><span class="vh">Sale price </span>$4.99</b></span> <a class="store" href="https://jasonc101.itch.io/rts-4x-game-kits" data-link="rts-4x-kits" aria-label="RTS and 4X Game Kits on itch.io">On itch.io</a></p></div></li>
 <li class="card" data-gone="starter-kits" data-words="unity html5 javascript csharp prototype template">
 <img src="../../assets/covers/starter-kits-s.webp" srcset="../../assets/covers/starter-kits-s.webp 315w, ../../assets/covers/starter-kits.webp 630w" sizes="(max-width:40rem) 116px, (max-width:64rem) 30vw, 31vw" width="630" height="500" loading="lazy" decoding="async" alt="Four small game prototypes in a grid">
 <div><h3><a href="../../products/game-starter-kits/">Game Starter Kits</a></h3>
 <p class="line">24 small games and tools, each as a browser version and as a Unity 6 project.</p>
-<p class="row"><span class="price" data-price="starter-kits"><s><span class="vh">Normal price </span>$12.99</s> <b><span class="vh">Sale price </span>$6.49</b></span> <a class="store" href="https://jasonc101.itch.io/game-starter-kits" data-link="starter-kits" aria-label="Game Starter Kits on itch.io">On itch.io</a></p></div></li>
+<p class="row"><span class="price" data-price="starter-kits"><s><span class="vh">Normal price </span>$4.99</s> <b><span class="vh">Sale price </span>$2.49</b></span> <a class="store" href="https://jasonc101.itch.io/game-starter-kits" data-link="starter-kits" aria-label="Game Starter Kits on itch.io">On itch.io</a></p></div></li>
 <li class="card" data-gone="card-kit" data-words="deckbuilder roguelike html5 unity godot tarot playing cards tabletop">
 <img src="../../assets/covers/card-kit-s.webp" srcset="../../assets/covers/card-kit-s.webp 315w, ../../assets/covers/card-kit.webp 630w" sizes="(max-width:40rem) 116px, (max-width:64rem) 30vw, 31vw" width="630" height="500" loading="lazy" decoding="async" alt="A deckbuilder fight against a horned demon">
 <div><h3><a href="../../products/card-game-kit/">Card Game Kit</a></h3>
 <p class="line">Two deckbuilders with source, a card editor, painted cards, tarot decks and dice.</p>
-<p class="row"><span class="price" data-price="card-kit"><s><span class="vh">Normal price </span>$11.99</s> <b><span class="vh">Sale price </span>$5.99</b></span> <a class="store" href="https://jasonc101.itch.io/card-game-kit" data-link="card-kit" aria-label="Card Game Kit on itch.io">On itch.io</a></p></div></li>
+<p class="row"><span class="price" data-price="card-kit"><s><span class="vh">Normal price </span>$4.99</s> <b><span class="vh">Sale price </span>$2.49</b></span> <a class="store" href="https://jasonc101.itch.io/card-game-kit" data-link="card-kit" aria-label="Card Game Kit on itch.io">On itch.io</a></p></div></li>
 </ul></section>
 </main>
 <footer>
@@ -293,7 +316,7 @@ body{font-size:1rem}
 <img alt="">
 <div class="foot"><button type="button" class="prev" aria-label="Picture before"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button><p aria-live="polite"></p><button type="button" class="next" aria-label="Next picture"><svg viewBox="0 0 24 24"><path d="M9 4l8 8-8 8"/></svg></button></div>
 </dialog>
-<script type="application/json" id="cfg">{"sale":{"name":"Winter sale","percent":50,"ends":"2027-01-05T13:00:00-05:00","ends_text":"5 January 2027, 1 pm ET"},"price":{"tactics-kits":14.99,"rts-4x-kits":14.99,"starter-kits":12.99,"card-kit":11.99}}</script>
+<script type="application/json" id="cfg">{"sale":{"name":"Winter sale","percent":50,"ends":"2027-01-05T13:00:00-05:00","ends_text":"5 January 2027, 1 pm ET"},"price":{"tactics-kits":9.99,"rts-4x-kits":9.99,"starter-kits":4.99,"card-kit":4.99}}</script>
 <script>
 (function(){
 var $=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
@@ -393,5 +416,11 @@ $('.listen a').forEach(function(a){a.addEventListener('click',function(e){e.prev
  sound.play()});a.setAttribute('role','button')});
 })();
 </script>
+<dialog class="pix-view" aria-label="Large picture"><div><span></span><button type="button" class="pc">Close</button></div><img alt=""><div><button type="button" class="pp">Previous</button><p aria-live="polite"></p><button type="button" class="pn">Next</button></div></dialog>
+<script>(function(){var v=document.querySelector('.pix-view'),a=[].slice.call(document.querySelectorAll('.pix a')),i=0,im=v.querySelector('img'),p=v.querySelector('p');if(!v.showModal)return;
+function s(n){i=(n+a.length)%a.length;var t=a[i].querySelector('img').alt;im.src=a[i].href;im.alt=t;p.textContent=(i+1)+' of '+a.length+': '+t}
+a.forEach(function(x,n){x.addEventListener('click',function(e){if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();s(n);v.showModal()})});
+v.querySelector('.pc').onclick=function(){v.close()};v.querySelector('.pp').onclick=function(){s(i-1)};v.querySelector('.pn').onclick=function(){s(i+1)};
+v.addEventListener('keydown',function(e){if(e.key==='ArrowRight')s(i+1);if(e.key==='ArrowLeft')s(i-1)});v.addEventListener('close',function(){a[i].focus()})})();</script>
 </body>
 </html>

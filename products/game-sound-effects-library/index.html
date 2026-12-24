@@ -26,7 +26,7 @@
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../assets/icon-180.png">
 <link rel="preload" href="../../assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<script type="application/ld+json" id="ld">{"@context":"https://schema.org","@graph":[{"@type":"Product","name":"Game Sound Effects Library","sku":"sound-effects","description":"1,368 game sounds in 13 folders: menus, weapons, magic, footsteps, creatures, doors, weather. WAV and OGG. Listen to 65 seconds from the pack.","image":["https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/sound-effects/04.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/sound-effects/01.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/sound-effects/02.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/sound-effects/03.webp"],"url":"https://aaahoneydo-arch.github.io/jason-coleman-games/products/game-sound-effects-library/","brand":{"@type":"Brand","name":"Jason Coleman Games"},"offers":{"@type":"Offer","url":"https://jasonc101.itch.io/game-sound-effects-library","priceCurrency":"USD","price":"7.49","availability":"https://schema.org/InStock","priceValidUntil":"2027-01-05"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aaahoneydo-arch.github.io/jason-coleman-games/"},{"@type":"ListItem","position":2,"name":"Music, sound and voices","item":"https://aaahoneydo-arch.github.io/jason-coleman-games/#audio"},{"@type":"ListItem","position":3,"name":"Game Sound Effects Library","item":"https://aaahoneydo-arch.github.io/jason-coleman-games/products/game-sound-effects-library/"}]}]}</script>
+<script type="application/ld+json" id="ld">{"@context":"https://schema.org","@graph":[{"@type":"Product","name":"Game Sound Effects Library","sku":"sound-effects","description":"1,368 game sounds in 13 folders: menus, weapons, magic, footsteps, creatures, doors, weather. WAV and OGG. Listen to 65 seconds from the pack.","image":["https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/sound-effects/04.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/sound-effects/01.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/sound-effects/02.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/sound-effects/03.webp"],"url":"https://aaahoneydo-arch.github.io/jason-coleman-games/products/game-sound-effects-library/","brand":{"@type":"Brand","name":"Jason Coleman Games"},"offers":{"@type":"Offer","url":"https://jasonc101.itch.io/game-sound-effects-library","priceCurrency":"USD","price":"4.99","availability":"https://schema.org/InStock","priceValidUntil":"2027-01-05"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aaahoneydo-arch.github.io/jason-coleman-games/"},{"@type":"ListItem","position":2,"name":"Music, sound and voices","item":"https://aaahoneydo-arch.github.io/jason-coleman-games/#audio"},{"@type":"ListItem","position":3,"name":"Game Sound Effects Library","item":"https://aaahoneydo-arch.github.io/jason-coleman-games/products/game-sound-effects-library/"}]}]}</script>
 <style>
 @font-face{font-family:Archivo;src:url(../../assets/fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
 :root{--ground:#eaf0ee;--ink:#1d2226;--soft:#4b555b;--gold:#f2ad3b;--gold-text:#ffc866;--grass:#17643f;--dark:#1d2226;--dark-soft:#c3ccd0;--dark-rule:#56626a;--gutter:clamp(1.125rem,4vw,3.5rem)}
@@ -188,6 +188,25 @@ body{font-size:1rem}
 .card h3{margin-top:-.1rem}
 }
 @media (prefers-reduced-motion:reduce){html,.track{scroll-behavior:auto}}
+
+.pix{padding:clamp(2.75rem,6vw,4.5rem) var(--gutter) 0}
+.pix h2{font-size:clamp(1.45rem,1.2rem + .9vw,1.95rem)}
+.pix>p{color:var(--soft);margin:.4rem 0 1.25rem;max-width:42rem}
+.pix ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(11rem,1fr));gap:.6rem;grid-auto-flow:dense}
+.pix li a{display:block;height:100%;background:#2b3136;cursor:zoom-in}
+.pix li.w{grid-column:span 2}
+.pix img{width:100%;height:100%;object-fit:cover;aspect-ratio:1}
+.pix .w img{aspect-ratio:2/1}
+.pix .s img{object-fit:contain;padding:.6rem}
+.pix a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.pix-view{border:0;padding:0;margin:0;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;background:#12161a;color:#fff}
+.pix-view[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.pix-view img{width:100%;height:100%;object-fit:contain}
+.pix-view button{border:0;background:none;color:#fff;font:inherit;min-width:3.25rem;min-height:3.25rem;padding:0 1rem;cursor:pointer}
+.pix-view button:hover{background:var(--gold);color:var(--ink)}
+.pix-view div{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.demo{display:block;text-align:center;font-weight:680;border:2px solid var(--ink);padding:.8rem 1.3rem;text-decoration:none}
+.demo:hover{background:var(--ink);color:var(--ground)}
 </style>
 </head>
 <body>
@@ -224,11 +243,11 @@ body{font-size:1rem}
 </section>
 <div class="buy">
 <p class="what">1,368 effects sorted by use: menus, weapons, magic, footsteps, creatures and more.</p>
-<p class="price"><span data-price="sound-effects"><s><span class="vh">Normal price </span>$14.99</s> <b><span class="vh">Sale price </span>$7.49</b></span></p>
+<p class="price"><span data-price="sound-effects"><s><span class="vh">Normal price </span>$9.99</s> <b><span class="vh">Sale price </span>$4.99</b></span></p>
 <p class="until" data-sale>Winter sale, 50% off until 5 January 2027, 1 pm ET.</p>
 <a class="btn main" href="https://jasonc101.itch.io/game-sound-effects-library" data-link="sound-effects">Buy on itch.io</a>
 <p class="small">You pay and download on itch.io.</p>
-<p class="small">Also in the <a href="https://itch.io/s/246142/game-audio-bundle-everything-your-game-needs-to-be-heard">Game Audio Bundle</a> with 5 other packs for $17.99.</p>
+<p class="small">Also in the <a href="https://itch.io/s/246142/game-audio-bundle-everything-your-game-needs-to-be-heard">Game Audio Bundle</a> with 5 other packs for $9.99.</p>
 <p class="small">Also in the <a href="../all-access-pass/">All-Access Pass</a>, with all other packs.</p>
 <dl><dt>Formats</dt><dd>Each sound as WAV (44.1 kHz, 16-bit) and OGG, almost all mono. One zip of 119 MB, with a page that searches and plays everything offline.</dd></dl>
 </div>
@@ -252,8 +271,12 @@ body{font-size:1rem}
 <section><h2>What you may do with it</h2><p>Use it in your own free and paid games and videos, with no royalties. Please do not resell or share the sound files themselves. The licence file in the download has the exact terms. Made with AI tools, like everything I make.</p></section>
 </div>
 </div>
+<section class="pix" aria-labelledby="h-pix"><h2 id="h-pix">More pictures from Game Sound Effects Library</h2><p>1 more pictures of what is in the pack, in small web size. Click one to enlarge it.</p>
+<ul>
+<li class="w"><a href="../../assets/p/sound-effects/more/game-sound-effects-library-01.webp"><img src="../../assets/p/sound-effects/more/game-sound-effects-library-01-s.webp" width="1280" height="720" loading="lazy" decoding="async" alt="Game Sound Effects Library, picture 1"></a></li>
+</ul></section>
 <section class="end dark" aria-label="Buy Game Sound Effects Library">
-<div><h2>Game Sound Effects Library</h2><p class="price"><span data-price="sound-effects"><s><span class="vh">Normal price </span>$14.99</s> <b><span class="vh">Sale price </span>$7.49</b></span></p></div>
+<div><h2>Game Sound Effects Library</h2><p class="price"><span data-price="sound-effects"><s><span class="vh">Normal price </span>$9.99</s> <b><span class="vh">Sale price </span>$4.99</b></span></p></div>
 <div class="acts"><a class="btn main" href="https://jasonc101.itch.io/game-sound-effects-library" data-link="sound-effects">Buy on itch.io</a><a href="../all-access-pass/">Or get every pack with the All-Access Pass</a></div>
 </section>
 </article>
@@ -263,17 +286,17 @@ body{font-size:1rem}
 <img src="../../assets/covers/voice-pack-s.webp" srcset="../../assets/covers/voice-pack-s.webp 315w, ../../assets/covers/voice-pack.webp 630w" sizes="(max-width:40rem) 116px, (max-width:64rem) 30vw, 31vw" width="630" height="500" loading="lazy" decoding="async" alt="A knight, an orc and a ghost above a voice wave">
 <div><h3><a href="../../products/game-voice-pack/">Game Voice Pack</a></h3>
 <p class="line">727 lines for shopkeepers, heroes, monsters and a narrator, in 17 AI-made voice styles.</p>
-<p class="row"><span class="price" data-price="voice-pack"><s><span class="vh">Normal price </span>$9.99</s> <b><span class="vh">Sale price </span>$4.99</b></span> <a class="store" href="https://jasonc101.itch.io/game-voice-pack" data-link="voice-pack" aria-label="Game Voice Pack on itch.io">On itch.io</a></p></div></li>
+<p class="row"><span class="price" data-price="voice-pack"><s><span class="vh">Normal price </span>$4.99</s> <b><span class="vh">Sale price </span>$2.49</b></span> <a class="store" href="https://jasonc101.itch.io/game-voice-pack" data-link="voice-pack" aria-label="Game Voice Pack on itch.io">On itch.io</a></p></div></li>
 <li class="card" data-gone="game-music" data-words="mp3 ogg wav rpg fantasy retro chiptune horror">
 <img src="../../assets/covers/game-music-s.webp" srcset="../../assets/covers/game-music-s.webp 315w, ../../assets/covers/game-music.webp 630w" sizes="(max-width:40rem) 116px, (max-width:64rem) 30vw, 31vw" width="630" height="500" loading="lazy" decoding="async" alt="A violin in violet light">
 <div><h3><a href="../../products/game-music-collection/">Game Music Collection</a></h3>
 <p class="line">139 tracks and loops in many moods, from tavern to boss fight, and 238 small sounds.</p>
-<p class="row"><span class="price" data-price="game-music"><s><span class="vh">Normal price </span>$14.99</s> <b><span class="vh">Sale price </span>$7.49</b></span> <a class="store" href="https://jasonc101.itch.io/game-music-collection" data-link="game-music" aria-label="Game Music Collection on itch.io">On itch.io</a></p></div></li>
+<p class="row"><span class="price" data-price="game-music"><s><span class="vh">Normal price </span>$9.99</s> <b><span class="vh">Sale price </span>$4.99</b></span> <a class="store" href="https://jasonc101.itch.io/game-music-collection" data-link="game-music" aria-label="Game Music Collection on itch.io">On itch.io</a></p></div></li>
 <li class="card" data-gone="racing-sounds" data-words="sfx wav car engine loops">
 <img src="../../assets/covers/racing-sounds-s.webp" srcset="../../assets/covers/racing-sounds-s.webp 315w, ../../assets/covers/racing-sounds.webp 630w" sizes="(max-width:40rem) 116px, (max-width:64rem) 30vw, 31vw" width="630" height="500" loading="lazy" decoding="async" alt="Two sports cars racing through a wet city at night">
 <div><h3><a href="../../products/racing-sound-pack/">Racing Sound Pack</a></h3>
 <p class="line">255 sounds, with loops for 14 engines, plus road, surface, vehicle and pit sounds.</p>
-<p class="row"><span class="price" data-price="racing-sounds"><s><span class="vh">Normal price </span>$9.99</s> <b><span class="vh">Sale price </span>$4.99</b></span> <a class="store" href="https://jasonc101.itch.io/racing-sound-pack" data-link="racing-sounds" aria-label="Racing Sound Pack on itch.io">On itch.io</a></p></div></li>
+<p class="row"><span class="price" data-price="racing-sounds"><s><span class="vh">Normal price </span>$4.99</s> <b><span class="vh">Sale price </span>$2.49</b></span> <a class="store" href="https://jasonc101.itch.io/racing-sound-pack" data-link="racing-sounds" aria-label="Racing Sound Pack on itch.io">On itch.io</a></p></div></li>
 </ul></section>
 </main>
 <footer>
@@ -290,7 +313,7 @@ body{font-size:1rem}
 <img alt="">
 <div class="foot"><button type="button" class="prev" aria-label="Picture before"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button><p aria-live="polite"></p><button type="button" class="next" aria-label="Next picture"><svg viewBox="0 0 24 24"><path d="M9 4l8 8-8 8"/></svg></button></div>
 </dialog>
-<script type="application/json" id="cfg">{"sale":{"name":"Winter sale","percent":50,"ends":"2027-01-05T13:00:00-05:00","ends_text":"5 January 2027, 1 pm ET"},"price":{"sound-effects":14.99,"voice-pack":9.99,"game-music":14.99,"racing-sounds":9.99}}</script>
+<script type="application/json" id="cfg">{"sale":{"name":"Winter sale","percent":50,"ends":"2027-01-05T13:00:00-05:00","ends_text":"5 January 2027, 1 pm ET"},"price":{"sound-effects":9.99,"voice-pack":4.99,"game-music":9.99,"racing-sounds":4.99}}</script>
 <script>
 (function(){
 var $=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
@@ -390,5 +413,11 @@ $('.listen a').forEach(function(a){a.addEventListener('click',function(e){e.prev
  sound.play()});a.setAttribute('role','button')});
 })();
 </script>
+<dialog class="pix-view" aria-label="Large picture"><div><span></span><button type="button" class="pc">Close</button></div><img alt=""><div><button type="button" class="pp">Previous</button><p aria-live="polite"></p><button type="button" class="pn">Next</button></div></dialog>
+<script>(function(){var v=document.querySelector('.pix-view'),a=[].slice.call(document.querySelectorAll('.pix a')),i=0,im=v.querySelector('img'),p=v.querySelector('p');if(!v.showModal)return;
+function s(n){i=(n+a.length)%a.length;var t=a[i].querySelector('img').alt;im.src=a[i].href;im.alt=t;p.textContent=(i+1)+' of '+a.length+': '+t}
+a.forEach(function(x,n){x.addEventListener('click',function(e){if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();s(n);v.showModal()})});
+v.querySelector('.pc').onclick=function(){v.close()};v.querySelector('.pp').onclick=function(){s(i-1)};v.querySelector('.pn').onclick=function(){s(i+1)};
+v.addEventListener('keydown',function(e){if(e.key==='ArrowRight')s(i+1);if(e.key==='ArrowLeft')s(i-1)});v.addEventListener('close',function(){a[i].focus()})})();</script>
 </body>
 </html>

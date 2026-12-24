@@ -1,0 +1,370 @@
+{
+ "sale": {
+  "name": "Winter sale",
+  "percent": 50,
+  "ends": "2027-01-05T13:00:00-05:00",
+  "ends_text": "5 January 2027, 1 pm ET"
+ },
+ "pass": {
+  "id": "pass",
+  "name": "All-Access Lifetime Pass",
+  "price": 29.99,
+  "url": "https://jasonc101.itch.io/all-access-lifetime-pass-every-game-kit"
+ },
+ "products": [
+  {
+   "id": "free-games-sampler",
+   "name": "Free Browser Games",
+   "price": 0,
+   "url": "https://jasonc101.itch.io/free-games-sampler"
+  },
+  {
+   "id": "free-guides",
+   "name": "Free Game Dev Guides",
+   "price": 0,
+   "url": "https://jasonc101.itch.io/free-game-dev-guides"
+  },
+  {
+   "id": "jays-arcade",
+   "name": "Jay's Arcade",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/jays-arcade"
+  },
+  {
+   "id": "tycoon-sim-kits",
+   "name": "Tycoon and Sim Game Kits",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/tycoon-sim-game-kits"
+  },
+  {
+   "id": "puzzle-kits",
+   "name": "Puzzle Game Kits",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/puzzle-game-kits"
+  },
+  {
+   "id": "rts-4x-kits",
+   "name": "RTS and 4X Game Kits",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/rts-4x-game-kits"
+  },
+  {
+   "id": "horde-td-kits",
+   "name": "Horde Survival and Tower Defense Kits",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/horde-survival-tower-defense-kits"
+  },
+  {
+   "id": "rpg-kits",
+   "name": "RPG and Dungeon Crawler Game Kits",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/rpg-dungeon-crawler-game-kits"
+  },
+  {
+   "id": "tactics-kits",
+   "name": "Tactics and Auto-Battler Kits",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/tactics-auto-battler-game-kits"
+  },
+  {
+   "id": "story-kits",
+   "name": "Horror and Mystery Story Games",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/horror-mystery-story-games"
+  },
+  {
+   "id": "card-kit",
+   "name": "Card Game Kit",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/card-game-kit"
+  },
+  {
+   "id": "racing-action-kits",
+   "name": "Racing, Runner and Platformer Game Kits",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/racing-runner-action-game-kits"
+  },
+  {
+   "id": "html5-templates",
+   "name": "HTML5 Game Templates",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/html5-game-templates"
+  },
+  {
+   "id": "starter-kits",
+   "name": "Game Starter Kits",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/game-starter-kits"
+  },
+  {
+   "id": "bubble-shooter-kit",
+   "name": "Bubble Shooter Game Kit",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/bubble-lagoon-bubble-shooter-game-kit"
+  },
+  {
+   "id": "godot-rts-systems",
+   "name": "Godot 4 3D RTS Systems",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/godot-4-3d-rts-systems"
+  },
+  {
+   "id": "horror-maker-kit",
+   "name": "Horror Game Maker Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/horror-maker-kit"
+  },
+  {
+   "id": "survival-framework",
+   "name": "Survival and Building Framework",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/i-got-this-godot-4-open-world-3d-survival-building-framework"
+  },
+  {
+   "id": "action-rpg-combat",
+   "name": "Action RPG Combat Example",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/godot-4-arpg-tactical-combat-defense-framework"
+  },
+  {
+   "id": "stealth-guard-ai",
+   "name": "Stealth Guard AI Example",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/unity-pro-hierarchical-state-machine-ai-decision-architecture-hfsm"
+  },
+  {
+   "id": "rpg-foundation",
+   "name": "Python RPG Starter Engine",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/rpg-foundation-pack-python-rpg-starter"
+  },
+  {
+   "id": "shaders-workbench",
+   "name": "Shaders and Game Tech Workbench",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/shaders-game-tech-workbench"
+  },
+  {
+   "id": "developer-tools",
+   "name": "Game Developer Tools",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/game-developer-tools"
+  },
+  {
+   "id": "tower-defense-art",
+   "name": "Tower Defense Pixel Art Kit",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/tower-defense-kit"
+  },
+  {
+   "id": "topdown-towns",
+   "name": "Top-Down RPG Towns and Interiors",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/top-down-rpg-pixel-bundle"
+  },
+  {
+   "id": "tilesets-battlemaps",
+   "name": "Tilesets and Battlemaps",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/scifi-station-tileset"
+  },
+  {
+   "id": "dungeon-pack",
+   "name": "Roguelike Dungeon Pixel Pack",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/pixel-dungeon-kit"
+  },
+  {
+   "id": "platformer-pack",
+   "name": "Platformer Pixel Pack",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/platformer-pixel-bundle"
+  },
+  {
+   "id": "space-shooter-pack",
+   "name": "Space Shooter Pixel Pack",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/space-shooter-pixel-bundle"
+  },
+  {
+   "id": "character-creator",
+   "name": "Pixel Character Creator and RPG Portraits",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/pixel-character-creator"
+  },
+  {
+   "id": "overworld-maps",
+   "name": "Overworld Map Tileset and Tree Maker",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/overworld-map-kit"
+  },
+  {
+   "id": "sigils-potions",
+   "name": "Magic Circles and Potions",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/magic-circles-potions"
+  },
+  {
+   "id": "input-prompts",
+   "name": "Input Prompts and Cursors",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/input-prompts"
+  },
+  {
+   "id": "painted-ui",
+   "name": "Painted UI Frames",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/painted-ui-frames"
+  },
+  {
+   "id": "ui-skins",
+   "name": "UI Skin Kit and Frame Maker",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/ui-skin-kit-system"
+  },
+  {
+   "id": "matched-sprites",
+   "name": "Matched Sprite Sets",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/matched-sprite-sets"
+  },
+  {
+   "id": "realistic-sprites",
+   "name": "Realistic Game Sprites Library",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/realistic-game-sprites-library"
+  },
+  {
+   "id": "mech-sprites",
+   "name": "Sci-Fi and Mech Sprites",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/sci-fi-mech-sprites"
+  },
+  {
+   "id": "monster-bestiary",
+   "name": "Monster Bestiary",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/monster-bestiary"
+  },
+  {
+   "id": "cozy-items",
+   "name": "Cozy Farming Items",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/cozy-workshop-harvest-icons"
+  },
+  {
+   "id": "visual-novel-art",
+   "name": "Visual Novel Art",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/visual-novel-art"
+  },
+  {
+   "id": "animated-backgrounds",
+   "name": "Animated Backgrounds",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/animated-backgrounds-for-games"
+  },
+  {
+   "id": "cinematic-clips",
+   "name": "Cinematic Video Clips",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/cinematic-video-clips"
+  },
+  {
+   "id": "lowpoly-mega-pack",
+   "name": "Low-Poly 3D Mega Pack",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/pixel-shader-texture-3d-obj-master-suite"
+  },
+  {
+   "id": "military-base-kit",
+   "name": "Sci-Fi Military Base Kit",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/sci-fi-military-base-kit"
+  },
+  {
+   "id": "fantasy-pack-unreal",
+   "name": "Low-Poly Fantasy Kit",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/low-poly-fantasy-kit"
+  },
+  {
+   "id": "mechs-vehicles",
+   "name": "Low-Poly Mechs, Tanks and Vehicles",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/low-poly-mechs-tanks-vehicles"
+  },
+  {
+   "id": "racing-sounds",
+   "name": "Racing Sound Pack",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/racing-sound-pack"
+  },
+  {
+   "id": "racing-music",
+   "name": "Racing Music Pack",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/racing-music-pack"
+  },
+  {
+   "id": "game-music",
+   "name": "Game Music Collection",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/game-music-collection"
+  },
+  {
+   "id": "boss-music",
+   "name": "Boss Battle Music",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/boss-battle-music"
+  },
+  {
+   "id": "sound-effects",
+   "name": "Game Sound Effects Library",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/game-sound-effects-library"
+  },
+  {
+   "id": "voice-pack",
+   "name": "Game Voice Pack",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/game-voice-pack"
+  },
+  {
+   "id": "writing-fantasy",
+   "name": "Fantasy RPG Writing Pack",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/fantasy-rpg-writing-pack"
+  },
+  {
+   "id": "writing-scifi",
+   "name": "Sci-Fi Space Writing Pack",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/sci-fi-writing-pack"
+  },
+  {
+   "id": "writing-horror",
+   "name": "Horror and Mystery Writing Pack",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/horror-mystery-writing-pack"
+  },
+  {
+   "id": "writing-cozy",
+   "name": "Cozy Life Writing Pack",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/cozy-life-writing-pack"
+  },
+  {
+   "id": "writing-cyberpunk",
+   "name": "Cyberpunk City Writing Pack",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/cyberpunk-city-writing-pack"
+  },
+  {
+   "id": "writing-wasteland",
+   "name": "Wasteland Survival Writing Pack",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/wasteland-survival-writing-pack"
+  }
+ ]
+}

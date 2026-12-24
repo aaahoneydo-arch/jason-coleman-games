@@ -26,7 +26,7 @@
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../assets/icon-180.png">
 <link rel="preload" href="../../assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<script type="application/ld+json" id="ld">{"@context":"https://schema.org","@graph":[{"@type":"Product","name":"Realistic Game Sprites Library","sku":"realistic-sprites","description":"2,153 realistic painted sprites: characters, monsters, weapons, props, vehicles and effects, cut out as transparent PNG in two sizes.","image":["https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/realistic-sprites/01.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/realistic-sprites/02.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/realistic-sprites/03.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/realistic-sprites/04.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/realistic-sprites/05.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/realistic-sprites/06.webp"],"url":"https://aaahoneydo-arch.github.io/jason-coleman-games/products/realistic-game-sprites/","brand":{"@type":"Brand","name":"Jason Coleman Games"},"offers":{"@type":"Offer","url":"https://jasonc101.itch.io/realistic-game-sprites-library","priceCurrency":"USD","price":"7.49","availability":"https://schema.org/InStock","priceValidUntil":"2027-01-05"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aaahoneydo-arch.github.io/jason-coleman-games/"},{"@type":"ListItem","position":2,"name":"Painted art, interface and video","item":"https://aaahoneydo-arch.github.io/jason-coleman-games/#art"},{"@type":"ListItem","position":3,"name":"Realistic Game Sprites Library","item":"https://aaahoneydo-arch.github.io/jason-coleman-games/products/realistic-game-sprites/"}]}]}</script>
+<script type="application/ld+json" id="ld">{"@context":"https://schema.org","@graph":[{"@type":"Product","name":"Realistic Game Sprites Library","sku":"realistic-sprites","description":"2,153 realistic painted sprites: characters, monsters, weapons, props, vehicles and effects, cut out as transparent PNG in two sizes.","image":["https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/realistic-sprites/01.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/realistic-sprites/02.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/realistic-sprites/03.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/realistic-sprites/04.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/realistic-sprites/05.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/realistic-sprites/06.webp"],"url":"https://aaahoneydo-arch.github.io/jason-coleman-games/products/realistic-game-sprites/","brand":{"@type":"Brand","name":"Jason Coleman Games"},"offers":{"@type":"Offer","url":"https://jasonc101.itch.io/realistic-game-sprites-library","priceCurrency":"USD","price":"4.99","availability":"https://schema.org/InStock","priceValidUntil":"2027-01-05"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aaahoneydo-arch.github.io/jason-coleman-games/"},{"@type":"ListItem","position":2,"name":"Painted art, interface and video","item":"https://aaahoneydo-arch.github.io/jason-coleman-games/#art"},{"@type":"ListItem","position":3,"name":"Realistic Game Sprites Library","item":"https://aaahoneydo-arch.github.io/jason-coleman-games/products/realistic-game-sprites/"}]}]}</script>
 <style>
 @font-face{font-family:Archivo;src:url(../../assets/fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
 :root{--ground:#eaf0ee;--ink:#1d2226;--soft:#4b555b;--gold:#f2ad3b;--gold-text:#ffc866;--grass:#17643f;--dark:#1d2226;--dark-soft:#c3ccd0;--dark-rule:#56626a;--gutter:clamp(1.125rem,4vw,3.5rem)}
@@ -188,6 +188,25 @@ body{font-size:1rem}
 .card h3{margin-top:-.1rem}
 }
 @media (prefers-reduced-motion:reduce){html,.track{scroll-behavior:auto}}
+
+.pix{padding:clamp(2.75rem,6vw,4.5rem) var(--gutter) 0}
+.pix h2{font-size:clamp(1.45rem,1.2rem + .9vw,1.95rem)}
+.pix>p{color:var(--soft);margin:.4rem 0 1.25rem;max-width:42rem}
+.pix ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(11rem,1fr));gap:.6rem;grid-auto-flow:dense}
+.pix li a{display:block;height:100%;background:#2b3136;cursor:zoom-in}
+.pix li.w{grid-column:span 2}
+.pix img{width:100%;height:100%;object-fit:cover;aspect-ratio:1}
+.pix .w img{aspect-ratio:2/1}
+.pix .s img{object-fit:contain;padding:.6rem}
+.pix a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.pix-view{border:0;padding:0;margin:0;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;background:#12161a;color:#fff}
+.pix-view[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.pix-view img{width:100%;height:100%;object-fit:contain}
+.pix-view button{border:0;background:none;color:#fff;font:inherit;min-width:3.25rem;min-height:3.25rem;padding:0 1rem;cursor:pointer}
+.pix-view button:hover{background:var(--gold);color:var(--ink)}
+.pix-view div{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.demo{display:block;text-align:center;font-weight:680;border:2px solid var(--ink);padding:.8rem 1.3rem;text-decoration:none}
+.demo:hover{background:var(--ink);color:var(--ground)}
 </style>
 </head>
 <body>
@@ -228,7 +247,7 @@ body{font-size:1rem}
 </section>
 <div class="buy">
 <p class="what">More than 2,000 cut-out sprites: people, monsters, weapons, props and vehicles.</p>
-<p class="price"><span data-price="realistic-sprites"><s><span class="vh">Normal price </span>$14.99</s> <b><span class="vh">Sale price </span>$7.49</b></span></p>
+<p class="price"><span data-price="realistic-sprites"><s><span class="vh">Normal price </span>$9.99</s> <b><span class="vh">Sale price </span>$4.99</b></span></p>
 <p class="until" data-sale>Winter sale, 50% off until 5 January 2027, 1 pm ET.</p>
 <a class="btn main" href="https://jasonc101.itch.io/realistic-game-sprites-library" data-link="realistic-sprites">Buy on itch.io</a>
 <p class="small">You pay and download on itch.io.</p>
@@ -256,8 +275,42 @@ body{font-size:1rem}
 <section><h2>What you may do with it</h2><p>Use it in as many of your own free and paid games as you like, client work too, with no royalties. Please do not resell or share the files themselves. The licence file in the download has the exact terms. Made with AI tools, like everything I make.</p></section>
 </div>
 </div>
+<section class="pix" aria-labelledby="h-pix"><h2 id="h-pix">More pictures from Realistic Game Sprites Library</h2><p>31 more pictures of what is in the pack, in small web size. Click one to enlarge it.</p>
+<ul>
+<li class="w"><a href="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-01.webp"><img src="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-01-s.webp" width="720" height="372" loading="lazy" decoding="async" alt="Armoured six gill shark alt"></a></li>
+<li class="w"><a href="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-02.webp"><img src="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-02-s.webp" width="720" height="428" loading="lazy" decoding="async" alt="Seamless tile of dark ni"></a></li>
+<li class="w"><a href="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-03.webp"><img src="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-03-s.webp" width="420" height="276" loading="lazy" decoding="async" alt="Realistic transparent game sprite, picture 3"></a></li>
+<li class="w"><a href="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-04.webp"><img src="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-04-s.webp" width="606" height="394" loading="lazy" decoding="async" alt="Realistic transparent game sprite, picture 4"></a></li>
+<li class="w"><a href="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-05.webp"><img src="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-05-s.webp" width="638" height="356" loading="lazy" decoding="async" alt="Realistic transparent game sprite, picture 5"></a></li>
+<li class="s"><a href="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-06.webp"><img src="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-06-s.webp" width="510" height="382" loading="lazy" decoding="async" alt="Bog iron ore lump pickup"></a></li>
+<li class="s"><a href="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-07.webp"><img src="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-07-s.webp" width="620" height="462" loading="lazy" decoding="async" alt="Two wheeled bog iron ore"></a></li>
+<li class="s"><a href="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-08.webp"><img src="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-08-s.webp" width="516" height="462" loading="lazy" decoding="async" alt="Bumper ricochet ball"></a></li>
+<li class="s"><a href="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-09.webp"><img src="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-09-s.webp" width="444" height="478" loading="lazy" decoding="async" alt="Sabre toothed giant squi"></a></li>
+<li class="s"><a href="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-10.webp"><img src="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-10-s.webp" width="394" height="720" loading="lazy" decoding="async" alt="Carrying rubble"></a></li>
+<li class="s"><a href="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-11.webp"><img src="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-11-s.webp" width="720" height="544" loading="lazy" decoding="async" alt="Seamless tile of sea wav"></a></li>
+<li class="s"><a href="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-12.webp"><img src="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-12-s.webp" width="518" height="404" loading="lazy" decoding="async" alt="Coal gallery wall chunk"></a></li>
+<li class="s"><a href="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-13.webp"><img src="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-13-s.webp" width="480" height="406" loading="lazy" decoding="async" alt="Tallow candle stub picku"></a></li>
+<li class="s"><a href="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-14.webp"><img src="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-14-s.webp" width="402" height="720" loading="lazy" decoding="async" alt="Captain with banner"></a></li>
+<li class="s"><a href="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-15.webp"><img src="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-15-s.webp" width="510" height="454" loading="lazy" decoding="async" alt="Shotgun shell box pickup"></a></li>
+<li class="s"><a href="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-16.webp"><img src="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-16-s.webp" width="628" height="540" loading="lazy" decoding="async" alt="Windmill hex tile"></a></li>
+<li class="s"><a href="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-17.webp"><img src="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-17-s.webp" width="556" height="398" loading="lazy" decoding="async" alt="Fascine bundle"></a></li>
+<li class="s"><a href="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-18.webp"><img src="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-18-s.webp" width="376" height="456" loading="lazy" decoding="async" alt="Buttress block"></a></li>
+<li class="s"><a href="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-19.webp"><img src="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-19-s.webp" width="351" height="381" loading="lazy" decoding="async" alt="Realistic transparent game sprite, picture 19"></a></li>
+<li class="s"><a href="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-20.webp"><img src="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-20-s.webp" width="402" height="720" loading="lazy" decoding="async" alt="Realistic transparent game sprite, picture 20"></a></li>
+<li class="s"><a href="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-21.webp"><img src="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-21-s.webp" width="642" height="694" loading="lazy" decoding="async" alt="Realistic transparent game sprite, picture 21"></a></li>
+<li class="s"><a href="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-22.webp"><img src="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-22-s.webp" width="540" height="720" loading="lazy" decoding="async" alt="Realistic transparent game sprite, picture 22"></a></li>
+<li class="s"><a href="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-23.webp"><img src="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-23-s.webp" width="406" height="434" loading="lazy" decoding="async" alt="Realistic transparent game sprite, picture 23"></a></li>
+<li class="s"><a href="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-24.webp"><img src="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-24-s.webp" width="438" height="408" loading="lazy" decoding="async" alt="Realistic transparent game sprite, picture 24"></a></li>
+<li class="s"><a href="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-25.webp"><img src="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-25-s.webp" width="340" height="406" loading="lazy" decoding="async" alt="Realistic transparent game sprite, picture 25"></a></li>
+<li class="s"><a href="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-26.webp"><img src="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-26-s.webp" width="440" height="440" loading="lazy" decoding="async" alt="Realistic transparent game sprite, picture 26"></a></li>
+<li class="s"><a href="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-27.webp"><img src="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-27-s.webp" width="560" height="494" loading="lazy" decoding="async" alt="Realistic transparent game sprite, picture 27"></a></li>
+<li class="s"><a href="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-28.webp"><img src="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-28-s.webp" width="422" height="474" loading="lazy" decoding="async" alt="Realistic transparent game sprite, picture 28"></a></li>
+<li class="s"><a href="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-29.webp"><img src="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-29-s.webp" width="328" height="508" loading="lazy" decoding="async" alt="Realistic transparent game sprite, picture 29"></a></li>
+<li class="s"><a href="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-30.webp"><img src="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-30-s.webp" width="430" height="328" loading="lazy" decoding="async" alt="Realistic transparent game sprite, picture 30"></a></li>
+<li class="s"><a href="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-31.webp"><img src="../../assets/p/realistic-sprites/more/realistic-game-sprites-library-31-s.webp" width="480" height="470" loading="lazy" decoding="async" alt="Realistic transparent game sprite, picture 31"></a></li>
+</ul></section>
 <section class="end dark" aria-label="Buy Realistic Game Sprites Library">
-<div><h2>Realistic Game Sprites Library</h2><p class="price"><span data-price="realistic-sprites"><s><span class="vh">Normal price </span>$14.99</s> <b><span class="vh">Sale price </span>$7.49</b></span></p></div>
+<div><h2>Realistic Game Sprites Library</h2><p class="price"><span data-price="realistic-sprites"><s><span class="vh">Normal price </span>$9.99</s> <b><span class="vh">Sale price </span>$4.99</b></span></p></div>
 <div class="acts"><a class="btn main" href="https://jasonc101.itch.io/realistic-game-sprites-library" data-link="realistic-sprites">Buy on itch.io</a><a href="../all-access-pass/">Or get every pack with the All-Access Pass</a></div>
 </section>
 </article>
@@ -267,17 +320,17 @@ body{font-size:1rem}
 <img src="../../assets/covers/matched-sprites-s.webp" srcset="../../assets/covers/matched-sprites-s.webp 315w, ../../assets/covers/matched-sprites.webp 630w" sizes="(max-width:40rem) 116px, (max-width:64rem) 30vw, 31vw" width="630" height="500" loading="lazy" decoding="async" alt="A knight, a steam tractor, an airship, a cart, a troll and a beast in painted style">
 <div><h3><a href="../../products/matched-2d-sprite-sets/">Matched Sprite Sets</a></h3>
 <p class="line">Ten sets with 1,161 sprites in one painted style, so they can share a single game world.</p>
-<p class="row"><span class="price" data-price="matched-sprites"><s><span class="vh">Normal price </span>$14.99</s> <b><span class="vh">Sale price </span>$7.49</b></span> <a class="store" href="https://jasonc101.itch.io/matched-sprite-sets" data-link="matched-sprites" aria-label="Matched Sprite Sets on itch.io">On itch.io</a></p></div></li>
+<p class="row"><span class="price" data-price="matched-sprites"><s><span class="vh">Normal price </span>$9.99</s> <b><span class="vh">Sale price </span>$4.99</b></span> <a class="store" href="https://jasonc101.itch.io/matched-sprite-sets" data-link="matched-sprites" aria-label="Matched Sprite Sets on itch.io">On itch.io</a></p></div></li>
 <li class="card" data-gone="horror-maker-kit" data-words="vhs psx html5 templates dark fantasy ai">
 <img src="../../assets/covers/horror-maker-kit-s.webp" srcset="../../assets/covers/horror-maker-kit-s.webp 315w, ../../assets/covers/horror-maker-kit.webp 630w" sizes="(max-width:40rem) 116px, (max-width:64rem) 30vw, 31vw" width="630" height="500" loading="lazy" decoding="async" alt="A dark throne hall and a hooded figure in yellow">
 <div><h3><a href="../../products/horror-game-maker-kit/">Horror Game Maker Kit</a></h3>
 <p class="line">A Godot 4 starter with old-video shaders, a stalker that hunts you, 120 sounds and four games.</p>
-<p class="row"><span class="price" data-price="horror-maker-kit"><s><span class="vh">Normal price </span>$14.99</s> <b><span class="vh">Sale price </span>$7.49</b></span> <a class="store" href="https://jasonc101.itch.io/horror-maker-kit" data-link="horror-maker-kit" aria-label="Horror Game Maker Kit on itch.io">On itch.io</a></p></div></li>
+<p class="row"><span class="price" data-price="horror-maker-kit"><s><span class="vh">Normal price </span>$9.99</s> <b><span class="vh">Sale price </span>$4.99</b></span> <a class="store" href="https://jasonc101.itch.io/horror-maker-kit" data-link="horror-maker-kit" aria-label="Horror Game Maker Kit on itch.io">On itch.io</a></p></div></li>
 <li class="card" data-gone="monster-bestiary" data-words="2d 3d undead fantasy enemies pixel art">
 <img src="../../assets/covers/monster-bestiary-s.webp" srcset="../../assets/covers/monster-bestiary-s.webp 315w, ../../assets/covers/monster-bestiary.webp 630w" sizes="(max-width:40rem) 116px, (max-width:64rem) 30vw, 31vw" width="630" height="500" loading="lazy" decoding="async" alt="A horned skull with cold blue eyes">
 <div><h3><a href="../../products/monster-bestiary/">Monster Bestiary</a></h3>
 <p class="line">16 animated pixel bosses, 20 small dungeon enemies and 63 painted undead pictures.</p>
-<p class="row"><span class="price" data-price="monster-bestiary"><s><span class="vh">Normal price </span>$9.99</s> <b><span class="vh">Sale price </span>$4.99</b></span> <a class="store" href="https://jasonc101.itch.io/monster-bestiary" data-link="monster-bestiary" aria-label="Monster Bestiary on itch.io">On itch.io</a></p></div></li>
+<p class="row"><span class="price" data-price="monster-bestiary"><s><span class="vh">Normal price </span>$4.99</s> <b><span class="vh">Sale price </span>$2.49</b></span> <a class="store" href="https://jasonc101.itch.io/monster-bestiary" data-link="monster-bestiary" aria-label="Monster Bestiary on itch.io">On itch.io</a></p></div></li>
 </ul></section>
 </main>
 <footer>
@@ -294,7 +347,7 @@ body{font-size:1rem}
 <img alt="">
 <div class="foot"><button type="button" class="prev" aria-label="Picture before"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button><p aria-live="polite"></p><button type="button" class="next" aria-label="Next picture"><svg viewBox="0 0 24 24"><path d="M9 4l8 8-8 8"/></svg></button></div>
 </dialog>
-<script type="application/json" id="cfg">{"sale":{"name":"Winter sale","percent":50,"ends":"2027-01-05T13:00:00-05:00","ends_text":"5 January 2027, 1 pm ET"},"price":{"realistic-sprites":14.99,"matched-sprites":14.99,"horror-maker-kit":14.99,"monster-bestiary":9.99}}</script>
+<script type="application/json" id="cfg">{"sale":{"name":"Winter sale","percent":50,"ends":"2027-01-05T13:00:00-05:00","ends_text":"5 January 2027, 1 pm ET"},"price":{"realistic-sprites":9.99,"matched-sprites":9.99,"horror-maker-kit":9.99,"monster-bestiary":4.99}}</script>
 <script>
 (function(){
 var $=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
@@ -394,5 +447,11 @@ $('.listen a').forEach(function(a){a.addEventListener('click',function(e){e.prev
  sound.play()});a.setAttribute('role','button')});
 })();
 </script>
+<dialog class="pix-view" aria-label="Large picture"><div><span></span><button type="button" class="pc">Close</button></div><img alt=""><div><button type="button" class="pp">Previous</button><p aria-live="polite"></p><button type="button" class="pn">Next</button></div></dialog>
+<script>(function(){var v=document.querySelector('.pix-view'),a=[].slice.call(document.querySelectorAll('.pix a')),i=0,im=v.querySelector('img'),p=v.querySelector('p');if(!v.showModal)return;
+function s(n){i=(n+a.length)%a.length;var t=a[i].querySelector('img').alt;im.src=a[i].href;im.alt=t;p.textContent=(i+1)+' of '+a.length+': '+t}
+a.forEach(function(x,n){x.addEventListener('click',function(e){if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();s(n);v.showModal()})});
+v.querySelector('.pc').onclick=function(){v.close()};v.querySelector('.pp').onclick=function(){s(i-1)};v.querySelector('.pn').onclick=function(){s(i+1)};
+v.addEventListener('keydown',function(e){if(e.key==='ArrowRight')s(i+1);if(e.key==='ArrowLeft')s(i-1)});v.addEventListener('close',function(){a[i].focus()})})();</script>
 </body>
 </html>

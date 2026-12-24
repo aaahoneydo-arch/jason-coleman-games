@@ -26,7 +26,7 @@
 <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../assets/icon-180.png">
 <link rel="preload" href="../../assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<script type="application/ld+json" id="ld">{"@context":"https://schema.org","@graph":[{"@type":"Product","name":"Animated Backgrounds","sku":"animated-backgrounds","description":"80 moving scenes for title screens, visual novels and menus: neon rain, taverns, haunted motels and ship decks. MP4 with stills. See clips here.","image":["https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/animated-backgrounds/01.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/animated-backgrounds/02.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/animated-backgrounds/03.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/animated-backgrounds/04.webp"],"url":"https://aaahoneydo-arch.github.io/jason-coleman-games/products/animated-game-backgrounds/","brand":{"@type":"Brand","name":"Jason Coleman Games"},"offers":{"@type":"Offer","url":"https://jasonc101.itch.io/animated-backgrounds-for-games","priceCurrency":"USD","price":"5.99","availability":"https://schema.org/InStock","priceValidUntil":"2027-01-05"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aaahoneydo-arch.github.io/jason-coleman-games/"},{"@type":"ListItem","position":2,"name":"Painted art, interface and video","item":"https://aaahoneydo-arch.github.io/jason-coleman-games/#art"},{"@type":"ListItem","position":3,"name":"Animated Backgrounds","item":"https://aaahoneydo-arch.github.io/jason-coleman-games/products/animated-game-backgrounds/"}]}]}</script>
+<script type="application/ld+json" id="ld">{"@context":"https://schema.org","@graph":[{"@type":"Product","name":"Animated Backgrounds","sku":"animated-backgrounds","description":"80 moving scenes for title screens, visual novels and menus: neon rain, taverns, haunted motels and ship decks. MP4 with stills. See clips here.","image":["https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/animated-backgrounds/01.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/animated-backgrounds/02.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/animated-backgrounds/03.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/animated-backgrounds/04.webp"],"url":"https://aaahoneydo-arch.github.io/jason-coleman-games/products/animated-game-backgrounds/","brand":{"@type":"Brand","name":"Jason Coleman Games"},"offers":{"@type":"Offer","url":"https://jasonc101.itch.io/animated-backgrounds-for-games","priceCurrency":"USD","price":"2.49","availability":"https://schema.org/InStock","priceValidUntil":"2027-01-05"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aaahoneydo-arch.github.io/jason-coleman-games/"},{"@type":"ListItem","position":2,"name":"Painted art, interface and video","item":"https://aaahoneydo-arch.github.io/jason-coleman-games/#art"},{"@type":"ListItem","position":3,"name":"Animated Backgrounds","item":"https://aaahoneydo-arch.github.io/jason-coleman-games/products/animated-game-backgrounds/"}]}]}</script>
 <style>
 @font-face{font-family:Archivo;src:url(../../assets/fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
 :root{--ground:#eaf0ee;--ink:#1d2226;--soft:#4b555b;--gold:#f2ad3b;--gold-text:#ffc866;--grass:#17643f;--dark:#1d2226;--dark-soft:#c3ccd0;--dark-rule:#56626a;--gutter:clamp(1.125rem,4vw,3.5rem)}
@@ -188,6 +188,25 @@ body{font-size:1rem}
 .card h3{margin-top:-.1rem}
 }
 @media (prefers-reduced-motion:reduce){html,.track{scroll-behavior:auto}}
+
+.pix{padding:clamp(2.75rem,6vw,4.5rem) var(--gutter) 0}
+.pix h2{font-size:clamp(1.45rem,1.2rem + .9vw,1.95rem)}
+.pix>p{color:var(--soft);margin:.4rem 0 1.25rem;max-width:42rem}
+.pix ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(11rem,1fr));gap:.6rem;grid-auto-flow:dense}
+.pix li a{display:block;height:100%;background:#2b3136;cursor:zoom-in}
+.pix li.w{grid-column:span 2}
+.pix img{width:100%;height:100%;object-fit:cover;aspect-ratio:1}
+.pix .w img{aspect-ratio:2/1}
+.pix .s img{object-fit:contain;padding:.6rem}
+.pix a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.pix-view{border:0;padding:0;margin:0;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;background:#12161a;color:#fff}
+.pix-view[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.pix-view img{width:100%;height:100%;object-fit:contain}
+.pix-view button{border:0;background:none;color:#fff;font:inherit;min-width:3.25rem;min-height:3.25rem;padding:0 1rem;cursor:pointer}
+.pix-view button:hover{background:var(--gold);color:var(--ink)}
+.pix-view div{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.demo{display:block;text-align:center;font-weight:680;border:2px solid var(--ink);padding:.8rem 1.3rem;text-decoration:none}
+.demo:hover{background:var(--ink);color:var(--ground)}
 </style>
 </head>
 <body>
@@ -236,7 +255,7 @@ body{font-size:1rem}
 </section>
 <div class="buy">
 <p class="what">80 moving scenes for menus and story games: cyberpunk, dark fantasy, horror and ocean.</p>
-<p class="price"><span data-price="animated-backgrounds"><s><span class="vh">Normal price </span>$11.99</s> <b><span class="vh">Sale price </span>$5.99</b></span></p>
+<p class="price"><span data-price="animated-backgrounds"><s><span class="vh">Normal price </span>$4.99</s> <b><span class="vh">Sale price </span>$2.49</b></span></p>
 <p class="until" data-sale>Winter sale, 50% off until 5 January 2027, 1 pm ET.</p>
 <a class="btn main" href="https://jasonc101.itch.io/animated-backgrounds-for-games" data-link="animated-backgrounds">Buy on itch.io</a>
 <p class="small">You pay and download on itch.io.</p>
@@ -263,8 +282,50 @@ body{font-size:1rem}
 <section><h2>What you may do with it</h2><p>Use it in as many of your own free and paid games as you like, client work too, with no royalties. Please do not resell or share the files themselves. The licence file in the download has the exact terms. Made with AI tools, like everything I make.</p></section>
 </div>
 </div>
+<section class="pix" aria-labelledby="h-pix"><h2 id="h-pix">More pictures from Animated Backgrounds</h2><p>39 more pictures of what is in the pack, in small web size. Click one to enlarge it.</p>
+<ul>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-01.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-01-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 1"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-02.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-02-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 2"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-03.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-03-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 3"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-04.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-04-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 4"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-05.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-05-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 5"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-06.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-06-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 6"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-07.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-07-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 7"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-08.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-08-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 8"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-09.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-09-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 9"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-10.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-10-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 10"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-11.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-11-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 11"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-12.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-12-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 12"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-13.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-13-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 13"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-14.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-14-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 14"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-15.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-15-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 15"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-16.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-16-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 16"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-17.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-17-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 17"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-18.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-18-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 18"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-19.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-19-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 19"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-20.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-20-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 20"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-21.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-21-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 21"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-22.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-22-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 22"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-23.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-23-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 23"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-24.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-24-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 24"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-25.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-25-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 25"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-26.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-26-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 26"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-27.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-27-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 27"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-28.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-28-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 28"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-29.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-29-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 29"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-30.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-30-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 30"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-31.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-31-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 31"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-32.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-32-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 32"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-33.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-33-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 33"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-34.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-34-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 34"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-35.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-35-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 35"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-36.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-36-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 36"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-37.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-37-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 37"></a></li>
+<li class="w"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-38.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-38-s.webp" width="720" height="405" loading="lazy" decoding="async" alt="Still from an animated game background, picture 38"></a></li>
+<li class="s"><a href="../../assets/p/animated-backgrounds/more/animated-backgrounds-39.webp"><img src="../../assets/p/animated-backgrounds/more/animated-backgrounds-39-s.webp" width="720" height="540" loading="lazy" decoding="async" alt="Still from an animated game background, picture 39"></a></li>
+</ul></section>
 <section class="end dark" aria-label="Buy Animated Backgrounds">
-<div><h2>Animated Backgrounds</h2><p class="price"><span data-price="animated-backgrounds"><s><span class="vh">Normal price </span>$11.99</s> <b><span class="vh">Sale price </span>$5.99</b></span></p></div>
+<div><h2>Animated Backgrounds</h2><p class="price"><span data-price="animated-backgrounds"><s><span class="vh">Normal price </span>$4.99</s> <b><span class="vh">Sale price </span>$2.49</b></span></p></div>
 <div class="acts"><a class="btn main" href="https://jasonc101.itch.io/animated-backgrounds-for-games" data-link="animated-backgrounds">Buy on itch.io</a><a href="../all-access-pass/">Or get every pack with the All-Access Pass</a></div>
 </section>
 </article>
@@ -274,17 +335,17 @@ body{font-size:1rem}
 <img src="../../assets/covers/cinematic-clips-s.webp" srcset="../../assets/covers/cinematic-clips-s.webp 315w, ../../assets/covers/cinematic-clips.webp 630w" sizes="(max-width:40rem) 116px, (max-width:64rem) 30vw, 31vw" width="630" height="500" loading="lazy" decoding="async" alt="A medieval army under exploding fire">
 <div><h3><a href="../../products/cinematic-video-clips/">Cinematic Video Clips</a></h3>
 <p class="line">157 clips in eleven packs for menus, trailers and cutscenes, and 44 silent loops.</p>
-<p class="row"><span class="price" data-price="cinematic-clips"><s><span class="vh">Normal price </span>$14.99</s> <b><span class="vh">Sale price </span>$7.49</b></span> <a class="store" href="https://jasonc101.itch.io/cinematic-video-clips" data-link="cinematic-clips" aria-label="Cinematic Video Clips on itch.io">On itch.io</a></p></div></li>
+<p class="row"><span class="price" data-price="cinematic-clips"><s><span class="vh">Normal price </span>$9.99</s> <b><span class="vh">Sale price </span>$4.99</b></span> <a class="store" href="https://jasonc101.itch.io/cinematic-video-clips" data-link="cinematic-clips" aria-label="Cinematic Video Clips on itch.io">On itch.io</a></p></div></li>
 <li class="card" data-gone="visual-novel-art" data-words="characters backgrounds anime fantasy renpy">
 <img src="../../assets/covers/visual-novel-art-s.webp" srcset="../../assets/covers/visual-novel-art-s.webp 315w, ../../assets/covers/visual-novel-art.webp 630w" sizes="(max-width:40rem) 116px, (max-width:64rem) 30vw, 31vw" width="630" height="500" loading="lazy" decoding="async" alt="An elf and a knight in front of a castle at night">
 <div><h3><a href="../../products/visual-novel-art/">Visual Novel Art</a></h3>
 <p class="line">Portraits, story scenes and wide backgrounds for visual novels and story RPGs.</p>
-<p class="row"><span class="price" data-price="visual-novel-art"><s><span class="vh">Normal price </span>$14.99</s> <b><span class="vh">Sale price </span>$7.49</b></span> <a class="store" href="https://jasonc101.itch.io/visual-novel-art" data-link="visual-novel-art" aria-label="Visual Novel Art on itch.io">On itch.io</a></p></div></li>
+<p class="row"><span class="price" data-price="visual-novel-art"><s><span class="vh">Normal price </span>$9.99</s> <b><span class="vh">Sale price </span>$4.99</b></span> <a class="store" href="https://jasonc101.itch.io/visual-novel-art" data-link="visual-novel-art" aria-label="Visual Novel Art on itch.io">On itch.io</a></p></div></li>
 <li class="card" data-gone="game-music" data-words="mp3 ogg wav rpg fantasy retro chiptune horror">
 <img src="../../assets/covers/game-music-s.webp" srcset="../../assets/covers/game-music-s.webp 315w, ../../assets/covers/game-music.webp 630w" sizes="(max-width:40rem) 116px, (max-width:64rem) 30vw, 31vw" width="630" height="500" loading="lazy" decoding="async" alt="A violin in violet light">
 <div><h3><a href="../../products/game-music-collection/">Game Music Collection</a></h3>
 <p class="line">139 tracks and loops in many moods, from tavern to boss fight, and 238 small sounds.</p>
-<p class="row"><span class="price" data-price="game-music"><s><span class="vh">Normal price </span>$14.99</s> <b><span class="vh">Sale price </span>$7.49</b></span> <a class="store" href="https://jasonc101.itch.io/game-music-collection" data-link="game-music" aria-label="Game Music Collection on itch.io">On itch.io</a></p></div></li>
+<p class="row"><span class="price" data-price="game-music"><s><span class="vh">Normal price </span>$9.99</s> <b><span class="vh">Sale price </span>$4.99</b></span> <a class="store" href="https://jasonc101.itch.io/game-music-collection" data-link="game-music" aria-label="Game Music Collection on itch.io">On itch.io</a></p></div></li>
 </ul></section>
 </main>
 <footer>
@@ -301,7 +362,7 @@ body{font-size:1rem}
 <img alt="">
 <div class="foot"><button type="button" class="prev" aria-label="Picture before"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button><p aria-live="polite"></p><button type="button" class="next" aria-label="Next picture"><svg viewBox="0 0 24 24"><path d="M9 4l8 8-8 8"/></svg></button></div>
 </dialog>
-<script type="application/json" id="cfg">{"sale":{"name":"Winter sale","percent":50,"ends":"2027-01-05T13:00:00-05:00","ends_text":"5 January 2027, 1 pm ET"},"price":{"animated-backgrounds":11.99,"cinematic-clips":14.99,"visual-novel-art":14.99,"game-music":14.99}}</script>
+<script type="application/json" id="cfg">{"sale":{"name":"Winter sale","percent":50,"ends":"2027-01-05T13:00:00-05:00","ends_text":"5 January 2027, 1 pm ET"},"price":{"animated-backgrounds":4.99,"cinematic-clips":9.99,"visual-novel-art":9.99,"game-music":9.99}}</script>
 <script>
 (function(){
 var $=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
@@ -401,5 +462,11 @@ $('.listen a').forEach(function(a){a.addEventListener('click',function(e){e.prev
  sound.play()});a.setAttribute('role','button')});
 })();
 </script>
+<dialog class="pix-view" aria-label="Large picture"><div><span></span><button type="button" class="pc">Close</button></div><img alt=""><div><button type="button" class="pp">Previous</button><p aria-live="polite"></p><button type="button" class="pn">Next</button></div></dialog>
+<script>(function(){var v=document.querySelector('.pix-view'),a=[].slice.call(document.querySelectorAll('.pix a')),i=0,im=v.querySelector('img'),p=v.querySelector('p');if(!v.showModal)return;
+function s(n){i=(n+a.length)%a.length;var t=a[i].querySelector('img').alt;im.src=a[i].href;im.alt=t;p.textContent=(i+1)+' of '+a.length+': '+t}
+a.forEach(function(x,n){x.addEventListener('click',function(e){if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();s(n);v.showModal()})});
+v.querySelector('.pc').onclick=function(){v.close()};v.querySelector('.pp').onclick=function(){s(i-1)};v.querySelector('.pn').onclick=function(){s(i+1)};
+v.addEventListener('keydown',function(e){if(e.key==='ArrowRight')s(i+1);if(e.key==='ArrowLeft')s(i-1)});v.addEventListener('close',function(){a[i].focus()})})();</script>
 </body>
 </html>
