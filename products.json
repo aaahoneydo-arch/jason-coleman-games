@@ -701,6 +701,12 @@
    "name": "Beep Means You Pay",
    "price": 9.99,
    "url": "https://jasonc101.itch.io/beep-means-you-pay-godot-supermarket-game"
+  },
+  {
+   "id": "low-poly-farm-animals-2",
+   "name": "Farm Animals 2",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-farm-animals-2"
   }
  ]
 }
