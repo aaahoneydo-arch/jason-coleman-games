@@ -725,6 +725,42 @@
    "name": "Birds and Small Animals",
    "price": 9.99,
    "url": "https://jasonc101.itch.io/low-poly-birds-small-animals"
+  },
+  {
+   "id": "kit-painter-godot-plugin",
+   "name": "Kit Painter",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/kit-painter-godot-plugin"
+  },
+  {
+   "id": "collision-maker-godot-plugin",
+   "name": "Collision Maker",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/collision-maker-godot-plugin"
+  },
+  {
+   "id": "store-photographer-godot-plugin",
+   "name": "Store Photographer",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/store-photographer-godot-plugin"
+  },
+  {
+   "id": "palette-swapper-godot-plugin",
+   "name": "Palette Swapper",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/palette-swapper-godot-plugin"
+  },
+  {
+   "id": "animation-browser-godot-plugin",
+   "name": "Animation Browser",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/animation-browser-godot-plugin"
+  },
+  {
+   "id": "sound-shelf-godot-plugin",
+   "name": "Sound Shelf",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/sound-shelf-godot-plugin"
   }
  ]
 }
