@@ -665,6 +665,18 @@
    "name": "Low-Poly Dinosaur Valley Kit",
    "price": 9.99,
    "url": "https://jasonc101.itch.io/low-poly-dinosaur-valley-kit"
+  },
+  {
+   "id": "do-not-pet-the-scarabs-godot-tower-defense",
+   "name": "Do Not Pet the Scarabs",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/do-not-pet-the-scarabs-godot-tower-defense"
+  },
+  {
+   "id": "cold-shins-warm-parcels-godot-sled-game",
+   "name": "Cold Shins, Warm Parcels",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/cold-shins-warm-parcels-godot-sled-game"
   }
  ]
 }
