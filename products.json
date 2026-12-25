@@ -689,6 +689,42 @@
    "name": "Eleven Small Games for Godot 4",
    "price": 4.99,
    "url": "https://jasonc101.itch.io/eleven-small-godot-games-with-source"
+  },
+  {
+   "id": "low-poly-cinema-bowling-arcade-kit",
+   "name": "Cinema, Bowling and Arcade Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-cinema-bowling-arcade-kit"
+  },
+  {
+   "id": "low-poly-hotel-beach-resort-kit",
+   "name": "Hotel and Beach Resort Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-hotel-beach-resort-kit"
+  },
+  {
+   "id": "low-poly-wizard-school-potion-shop-kit",
+   "name": "Wizard School and Potion Shop Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-wizard-school-potion-shop-kit"
+  },
+  {
+   "id": "low-poly-fishing-village-harbor-market-kit",
+   "name": "Fishing Village and Harbor Market Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-fishing-village-harbor-market-kit"
+  },
+  {
+   "id": "low-poly-sports-fields-kit",
+   "name": "Sports Fields Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-sports-fields-kit"
+  },
+  {
+   "id": "low-poly-birds-small-animals",
+   "name": "Birds and Small Animals",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-birds-small-animals"
   }
  ]
 }
