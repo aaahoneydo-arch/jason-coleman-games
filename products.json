@@ -581,6 +581,18 @@
    "name": "Animal and Creature Sounds",
    "price": 4.99,
    "url": "https://jasonc101.itch.io/animal-creature-sounds"
+  },
+  {
+   "id": "low-poly-train-station-metro-kit",
+   "name": "Low-Poly Train Station and Metro Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-train-station-metro-kit"
+  },
+  {
+   "id": "low-poly-underwater-world-kit",
+   "name": "Low-Poly Underwater World Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-underwater-world-kit"
   }
  ]
 }
