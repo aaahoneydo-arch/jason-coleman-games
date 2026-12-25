@@ -515,6 +515,42 @@
    "name": "Menu and Button Sounds",
    "price": 4.99,
    "url": "https://jasonc101.itch.io/menu-button-sounds"
+  },
+  {
+   "id": "low-poly-monsters-kit",
+   "name": "Low-Poly Monsters",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-monsters-kit"
+  },
+  {
+   "id": "low-poly-fantasy-people-kit",
+   "name": "Low-Poly Fantasy People",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-fantasy-people-kit"
+  },
+  {
+   "id": "low-poly-dungeon-kit",
+   "name": "Low-Poly Dungeon Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-dungeon-kit"
+  },
+  {
+   "id": "low-poly-winter-village-kit",
+   "name": "Low-Poly Winter Village Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-winter-village-kit"
+  },
+  {
+   "id": "low-poly-jungle-desert-kit",
+   "name": "Low-Poly Jungle and Desert Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-jungle-desert-kit"
+  },
+  {
+   "id": "low-poly-school-hospital-kit",
+   "name": "Low-Poly School and Hospital Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-school-hospital-kit"
   }
  ]
 }
