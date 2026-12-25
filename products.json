@@ -455,6 +455,36 @@
    "name": "First-Person Weapons Kit",
    "price": 9.99,
    "url": "https://jasonc101.itch.io/low-poly-first-person-weapons"
+  },
+  {
+   "id": "low-poly-medieval-town-kit",
+   "name": "Low-Poly Medieval Town Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-medieval-town-kit"
+  },
+  {
+   "id": "low-poly-pirate-island-kit",
+   "name": "Low-Poly Pirate Island Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-pirate-island-kit"
+  },
+  {
+   "id": "low-poly-race-track-kit",
+   "name": "Low-Poly Race Track Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-race-track-kit"
+  },
+  {
+   "id": "low-poly-food-kitchen-kit",
+   "name": "Low-Poly Food and Kitchen Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-food-kitchen-kit"
+  },
+  {
+   "id": "low-poly-robots-kit",
+   "name": "Low-Poly Robots",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-robots-kit"
   }
  ]
 }
