@@ -551,6 +551,36 @@
    "name": "Low-Poly School and Hospital Kit",
    "price": 9.99,
    "url": "https://jasonc101.itch.io/low-poly-school-hospital-kit"
+  },
+  {
+   "id": "low-poly-haunted-house-kit",
+   "name": "Low-Poly Haunted House Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-haunted-house-kit"
+  },
+  {
+   "id": "low-poly-castle-rooms-kit",
+   "name": "Low-Poly Castle Rooms",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-castle-rooms-kit"
+  },
+  {
+   "id": "low-poly-camping-survival-kit",
+   "name": "Low-Poly Camping and Survival Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-camping-survival-kit"
+  },
+  {
+   "id": "low-poly-shops-food-trucks-kit",
+   "name": "Low-Poly Shops and Food Trucks",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-shops-food-trucks-kit"
+  },
+  {
+   "id": "animal-creature-sounds",
+   "name": "Animal and Creature Sounds",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/animal-creature-sounds"
   }
  ]
 }
