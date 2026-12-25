@@ -761,6 +761,18 @@
    "name": "Sound Shelf",
    "price": 9.99,
    "url": "https://jasonc101.itch.io/sound-shelf-godot-plugin"
+  },
+  {
+   "id": "low-poly-subway-sewer-tunnels-kit",
+   "name": "Subway and Sewer Tunnels Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-subway-sewer-tunnels-kit"
+  },
+  {
+   "id": "low-poly-medieval-inn-smithy-market-kit",
+   "name": "Medieval Inn, Smithy and Market Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-medieval-inn-smithy-market-kit"
   }
  ]
 }
