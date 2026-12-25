@@ -174,7 +174,7 @@ body{font-size:1rem}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .promo video{display:block;width:100%;max-width:1040px;height:auto;aspect-ratio:16/9;margin:1.25rem 0 .75rem;background:#111}
-</style>
+.yt{display:block;position:relative;max-width:1040px;margin:1.25rem 0 .75rem}.yt img{display:block;width:100%;height:auto}.yt span{position:absolute;inset:0;margin:auto;width:84px;height:84px;border-radius:50%;background:rgba(0,0,0,.72)}.yt span:after{content:"";position:absolute;left:33px;top:24px;border:18px solid transparent;border-left:28px solid #fff;border-right:0}.yt:focus-visible span,.yt:hover span{background:#b3202a}iframe.ytf{display:block;width:100%;max-width:1040px;margin:1.25rem 0 .75rem;aspect-ratio:16/9;height:auto;border:0}</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoObject", "name": "JC Games store trailer: game kits, pixel art, 3D models and music", "description": "A 40-second look at game kits with source code, pixel art, low-poly 3D models, moving backgrounds, music and sound effects by JC Games.", "thumbnailUrl": "https://aaahoneydo-arch.github.io/jason-coleman-games/assets/video/jc-games-trailer.webp", "contentUrl": "https://aaahoneydo-arch.github.io/jason-coleman-games/assets/video/jc-games-trailer.mp4", "uploadDate": "2026-12-24T15:00:00-05:00", "duration": "PT42S"}</script>
 </head>
 <body>
@@ -219,20 +219,23 @@ body{font-size:1rem}
 <section class="promo" aria-labelledby="h-promo"><h2 id="h-promo">See it all in 40 seconds</h2>
 <video src="assets/video/jc-games-trailer.mp4" poster="assets/video/jc-games-trailer.webp" width="1280" height="720" controls playsinline preload="none" aria-label="Store trailer: game kits, pixel art, 3D models, moving backgrounds and music by JC Games"></video>
 <p>The music is from my <a href="products/boss-battle-music/">Boss Battle Music</a> pack.</p></section>
+<section class="promo" aria-labelledby="h-making"><h2 id="h-making">Watch me build my next game</h2>
+<a class="yt" href="https://www.youtube.com/watch?v=4yLuBHkik_4" data-yt="4yLuBHkik_4" aria-label="Play the film on YouTube: My game then and now, five and a half minutes"><img src="assets/video/making-of-01.webp" width="1280" height="720" loading="lazy" alt="Then and now: early test figures beside the finished winged heroine"><span aria-hidden="true"></span></a>
+<p>From balls and boxes to an army of the dead: how my new game is growing, mistakes included.</p></section>
 <section id="products" aria-labelledby="h-products">
 <h2 id="h-products">Find what your game needs</h2>
 <form class="find" role="search" hidden>
 <div><label for="q">Search all 61 pages</label>
 <input id="q" type="search" autocomplete="off" placeholder="godot, dungeon, music"></div>
 <div role="group" aria-labelledby="chips-l"><p class="chips-label" id="chips-l">Or pick one kind</p>
-<div class="chips"><button type="button" aria-pressed="true" data-g="">All <span>59</span></button>
-<button type="button" aria-pressed="false" data-g="free">Play and learn <span>3</span></button>
+<div class="chips"><button type="button" aria-pressed="true" data-g="">All <span>62</span></button>
+<button type="button" aria-pressed="false" data-g="free">Play and learn <span>4</span></button>
 <button type="button" aria-pressed="false" data-g="audio">Music, sound and voices <span>6</span></button>
 <button type="button" aria-pressed="false" data-g="kits">Complete game kits <span>12</span></button>
 <button type="button" aria-pressed="false" data-g="code">Frameworks, examples and tools <span>8</span></button>
 <button type="button" aria-pressed="false" data-g="pixel">Pixel art <span>10</span></button>
 <button type="button" aria-pressed="false" data-g="art">Painted art, interface and video <span>10</span></button>
-<button type="button" aria-pressed="false" data-g="3d">3D models <span>4</span></button>
+<button type="button" aria-pressed="false" data-g="3d">3D models <span>6</span></button>
 <button type="button" aria-pressed="false" data-g="writing">Writing for games <span>6</span></button></div></div>
 </form>
 <p class="count" role="status"></p>
@@ -691,5 +694,6 @@ form.addEventListener('click',function(e){var b=e.target.closest('button');if(b)
 if(q.value)show();
 })();
 </script>
+<script>document.querySelectorAll("a[data-yt]").forEach(function(a){a.addEventListener("click",function(e){if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();var f=document.createElement("iframe");f.className="ytf";f.src="https://www.youtube-nocookie.com/embed/"+a.dataset.yt+"?autoplay=1";f.allow="autoplay; encrypted-media; fullscreen";f.allowFullscreen=true;f.title="My game then and now";a.replaceWith(f);f.focus()})})</script>
 </body>
 </html>
