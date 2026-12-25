@@ -485,6 +485,36 @@
    "name": "Low-Poly Robots",
    "price": 9.99,
    "url": "https://jasonc101.itch.io/low-poly-robots-kit"
+  },
+  {
+   "id": "weapon-sound-pack",
+   "name": "Weapon Sounds",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/weapon-sound-pack"
+  },
+  {
+   "id": "aircraft-boat-train-sounds",
+   "name": "Aircraft, Boat and Train Sounds",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/aircraft-boat-train-sounds"
+  },
+  {
+   "id": "footsteps-movement-sounds",
+   "name": "Footsteps and Movement Sounds",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/footsteps-movement-sounds"
+  },
+  {
+   "id": "sounds-of-places-loops",
+   "name": "Sounds of Places",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/sounds-of-places-loops"
+  },
+  {
+   "id": "menu-button-sounds",
+   "name": "Menu and Button Sounds",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/menu-button-sounds"
   }
  ]
 }
