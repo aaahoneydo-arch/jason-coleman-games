@@ -383,6 +383,78 @@
    "name": "Low-Poly City Kit",
    "price": 9.99,
    "url": "https://jasonc101.itch.io/low-poly-city-kit"
+  },
+  {
+   "id": "low-poly-nature-kit",
+   "name": "Low-Poly Nature Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-nature-kit"
+  },
+  {
+   "id": "low-poly-animals-kit",
+   "name": "Low-Poly Animals Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-animals-kit"
+  },
+  {
+   "id": "low-poly-interiors-kit",
+   "name": "Low-Poly Interiors Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-interiors-kit"
+  },
+  {
+   "id": "low-poly-amusement-park-kit",
+   "name": "Low-Poly Amusement Park Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-amusement-park-kit"
+  },
+  {
+   "id": "low-poly-harbor-railway-kit",
+   "name": "Low-Poly Harbor and Railway Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-harbor-railway-kit"
+  },
+  {
+   "id": "low-poly-cars-kit",
+   "name": "Low-Poly Cars Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-cars-kit"
+  },
+  {
+   "id": "low-poly-city-people-kit",
+   "name": "Low-Poly City People",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-city-people-kit"
+  },
+  {
+   "id": "low-poly-airport-kit",
+   "name": "Low-Poly Airport Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-airport-kit"
+  },
+  {
+   "id": "low-poly-farm-kit",
+   "name": "Low-Poly Farm Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-farm-kit"
+  },
+  {
+   "id": "low-poly-western-town-kit",
+   "name": "Low-Poly Western Town Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-western-town-kit"
+  },
+  {
+   "id": "low-poly-space-colony-kit",
+   "name": "Low-Poly Space Colony Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-space-colony-kit"
+  },
+  {
+   "id": "low-poly-first-person-weapons",
+   "name": "First-Person Weapons Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-first-person-weapons"
   }
  ]
 }
