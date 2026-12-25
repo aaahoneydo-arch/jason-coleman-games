@@ -677,6 +677,18 @@
    "name": "Cold Shins, Warm Parcels",
    "price": 9.99,
    "url": "https://jasonc101.itch.io/cold-shins-warm-parcels-godot-sled-game"
+  },
+  {
+   "id": "low-poly-forest-safari-animals",
+   "name": "Forest and Safari Animals",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-forest-safari-animals"
+  },
+  {
+   "id": "low-poly-ocean-animals",
+   "name": "Ocean Animals",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-ocean-animals"
   }
  ]
 }
