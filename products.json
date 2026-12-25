@@ -659,6 +659,12 @@
    "name": "Turnips Don't Pay Rent",
    "price": 9.99,
    "url": "https://jasonc101.itch.io/turnips-dont-pay-rent-godot-farm-game"
+  },
+  {
+   "id": "low-poly-dinosaur-valley-kit",
+   "name": "Low-Poly Dinosaur Valley Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-dinosaur-valley-kit"
   }
  ]
 }
