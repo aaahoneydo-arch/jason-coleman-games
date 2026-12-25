@@ -607,18 +607,6 @@
    "url": "https://jasonc101.itch.io/low-poly-egyptian-tomb-and-temple-kit"
   },
   {
-   "id": "mind-the-third-step-godot-dungeon-game",
-   "name": "Mind the Third Step",
-   "price": 9.99,
-   "url": "https://jasonc101.itch.io/mind-the-third-step-godot-dungeon-game"
-  },
-  {
-   "id": "please-knock-he-is-shy-godot-haunted-house",
-   "name": "Please Knock, He Is Shy",
-   "price": 9.99,
-   "url": "https://jasonc101.itch.io/please-knock-he-is-shy-godot-haunted-house"
-  },
-  {
    "id": "low-poly-japanese-garden-village-kit",
    "name": "Low-Poly Japanese Garden and Village Kit",
    "price": 9.99,
@@ -643,40 +631,10 @@
    "url": "https://jasonc101.itch.io/low-poly-gym-sports-kit"
   },
   {
-   "id": "burnt-toast-is-extra-godot-food-truck-game",
-   "name": "Burnt Toast Is Extra",
-   "price": 9.99,
-   "url": "https://jasonc101.itch.io/burnt-toast-is-extra-godot-food-truck-game"
-  },
-  {
-   "id": "dont-spill-the-chowder-godot-boat-race",
-   "name": "Don't Spill the Chowder",
-   "price": 9.99,
-   "url": "https://jasonc101.itch.io/dont-spill-the-chowder-godot-boat-race"
-  },
-  {
-   "id": "turnips-dont-pay-rent-godot-farm-game",
-   "name": "Turnips Don't Pay Rent",
-   "price": 9.99,
-   "url": "https://jasonc101.itch.io/turnips-dont-pay-rent-godot-farm-game"
-  },
-  {
    "id": "low-poly-dinosaur-valley-kit",
    "name": "Low-Poly Dinosaur Valley Kit",
    "price": 9.99,
    "url": "https://jasonc101.itch.io/low-poly-dinosaur-valley-kit"
-  },
-  {
-   "id": "do-not-pet-the-scarabs-godot-tower-defense",
-   "name": "Do Not Pet the Scarabs",
-   "price": 9.99,
-   "url": "https://jasonc101.itch.io/do-not-pet-the-scarabs-godot-tower-defense"
-  },
-  {
-   "id": "cold-shins-warm-parcels-godot-sled-game",
-   "name": "Cold Shins, Warm Parcels",
-   "price": 9.99,
-   "url": "https://jasonc101.itch.io/cold-shins-warm-parcels-godot-sled-game"
   },
   {
    "id": "low-poly-forest-safari-animals",
@@ -689,18 +647,6 @@
    "name": "Ocean Animals",
    "price": 9.99,
    "url": "https://jasonc101.itch.io/low-poly-ocean-animals"
-  },
-  {
-   "id": "stop-hitting-the-sphinx-godot-mini-golf",
-   "name": "Stop Hitting the Sphinx",
-   "price": 9.99,
-   "url": "https://jasonc101.itch.io/stop-hitting-the-sphinx-godot-mini-golf"
-  },
-  {
-   "id": "beep-means-you-pay-godot-supermarket-game",
-   "name": "Beep Means You Pay",
-   "price": 9.99,
-   "url": "https://jasonc101.itch.io/beep-means-you-pay-godot-supermarket-game"
   },
   {
    "id": "low-poly-farm-animals-2",
@@ -739,16 +685,10 @@
    "url": "https://jasonc101.itch.io/low-poly-museum-art-gallery-kit"
   },
   {
-   "id": "paper-plates-had-it-coming-godot-shooting-range",
-   "name": "Paper Plates Had It Coming",
-   "price": 9.99,
-   "url": "https://jasonc101.itch.io/paper-plates-had-it-coming-godot-shooting-range"
-  },
-  {
-   "id": "who-ordered-the-seventh-croissant-godot-cafe-game",
-   "name": "Who Ordered the Seventh Croissant",
-   "price": 9.99,
-   "url": "https://jasonc101.itch.io/who-ordered-the-seventh-croissant-godot-cafe-game"
+   "id": "eleven-small-godot-games-with-source",
+   "name": "Eleven Small Games for Godot 4",
+   "price": 19.99,
+   "url": "https://jasonc101.itch.io/eleven-small-godot-games-with-source"
   }
  ]
 }
