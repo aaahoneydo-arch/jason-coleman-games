@@ -689,6 +689,18 @@
    "name": "Ocean Animals",
    "price": 9.99,
    "url": "https://jasonc101.itch.io/low-poly-ocean-animals"
+  },
+  {
+   "id": "stop-hitting-the-sphinx-godot-mini-golf",
+   "name": "Stop Hitting the Sphinx",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/stop-hitting-the-sphinx-godot-mini-golf"
+  },
+  {
+   "id": "beep-means-you-pay-godot-supermarket-game",
+   "name": "Beep Means You Pay",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/beep-means-you-pay-godot-supermarket-game"
   }
  ]
 }

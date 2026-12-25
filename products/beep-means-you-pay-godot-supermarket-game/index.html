@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beep Means You Pay: supermarket game for Godot 4, with source | Jason Coleman Games</title>
+<meta name="description" content="A small supermarket game with full Godot 4 source: fill shelves, scan items, take the money and close the day.">
+<meta name="author" content="Jason Coleman">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://aaahoneydo-arch.github.io/jason-coleman-games/products/beep-means-you-pay-godot-supermarket-game/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Jason Coleman Games">
+<meta property="og:title" content="Beep Means You Pay: supermarket game for Godot 4, with source">
+<meta property="og:description" content="A small supermarket game with full Godot 4 source: fill shelves, scan items, take the money and close the day.">
+<meta property="og:url" content="https://aaahoneydo-arch.github.io/jason-coleman-games/products/beep-means-you-pay-godot-supermarket-game/">
+<meta property="og:image" content="https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/beep-means-you-pay-godot-supermarket-game/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A line of shoppers at the register in a low-poly supermarket">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Beep Means You Pay: supermarket game for Godot 4, with source">
+<meta name="twitter:description" content="A small supermarket game with full Godot 4 source: fill shelves, scan items, take the money and close the day.">
+<meta name="twitter:image" content="https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/beep-means-you-pay-godot-supermarket-game/share.jpg">
+<meta name="twitter:image:alt" content="A line of shoppers at the register in a low-poly supermarket">
+<meta name="theme-color" content="#1d2226">
+<link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/icon-180.png">
+<link rel="preload" href="../../assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json" id="ld">{"@context":"https://schema.org","@graph":[{"@type":"Product","name":"Beep Means You Pay","sku":"beep-means-you-pay-godot-supermarket-game","description":"A small supermarket game with full Godot 4 source: fill shelves, scan items, take the money and close the day.","image":["https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/beep-means-you-pay-godot-supermarket-game/01.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/beep-means-you-pay-godot-supermarket-game/02.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/beep-means-you-pay-godot-supermarket-game/03.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/beep-means-you-pay-godot-supermarket-game/04.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/beep-means-you-pay-godot-supermarket-game/05.webp","https://aaahoneydo-arch.github.io/jason-coleman-games/assets/p/beep-means-you-pay-godot-supermarket-game/06.webp"],"url":"https://aaahoneydo-arch.github.io/jason-coleman-games/products/beep-means-you-pay-godot-supermarket-game/","brand":{"@type":"Brand","name":"Jason Coleman Games"},"offers":{"@type":"Offer","url":"https://jasonc101.itch.io/beep-means-you-pay-godot-supermarket-game","priceCurrency":"USD","price":"4.99","availability":"https://schema.org/InStock","priceValidUntil":"2027-01-05"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://aaahoneydo-arch.github.io/jason-coleman-games/"},{"@type":"ListItem","position":2,"name":"Complete game kits","item":"https://aaahoneydo-arch.github.io/jason-coleman-games/#3d"},{"@type":"ListItem","position":3,"name":"Beep Means You Pay","item":"https://aaahoneydo-arch.github.io/jason-coleman-games/products/beep-means-you-pay-godot-supermarket-game/"}]}]}</script>
+<style>
+@font-face{font-family:Archivo;src:url(../../assets/fonts/archivo.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+:root{--ground:#eaf0ee;--ink:#1d2226;--soft:#4b555b;--gold:#f2ad3b;--gold-text:#ffc866;--grass:#17643f;--dark:#1d2226;--dark-soft:#c3ccd0;--dark-rule:#56626a;--gutter:clamp(1.125rem,4vw,3.5rem)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:1rem;-webkit-text-size-adjust:100%}
+body{background:var(--ground);color:var(--ink);font:400 1.0625rem/1.55 Archivo,"Helvetica Neue",Arial,sans-serif}
+img{display:block;max-width:100%;height:auto}
+ul{list-style:none;padding:0}
+a{color:inherit;text-underline-offset:.18em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.dark :focus-visible{outline-color:var(--gold)}
+h1,h2,h3{font-stretch:112%;font-weight:760;line-height:1.08;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(2.15rem,1.3rem + 2.7vw,3.7rem)}
+h2{font-size:clamp(1.8rem,1.3rem + 1.7vw,2.75rem)}
+h3{font-size:clamp(1.35rem,1.15rem + .7vw,1.75rem)}
+[hidden]{display:none!important}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:0;top:-4rem;background:var(--gold);color:var(--ink);padding:.75rem 1.25rem;z-index:9;font-weight:650}
+.skip:focus{top:0}
+.btn{display:inline-block;padding:.8rem 1.3rem;font-weight:680;text-decoration:none;border:2px solid var(--ink);line-height:1.25}
+.btn.main{background:var(--gold);border-color:var(--gold);color:#1d2226}
+.btn.main:hover{background:#ffc25c;border-color:#ffc25c}
+.btn.plain:hover{background:var(--ink);color:var(--ground)}
+
+.sale{background:var(--dark);color:#fff;text-align:center;padding:.5rem var(--gutter);font-size:.9375rem}
+.top{display:flex;flex-wrap:wrap;gap:.25rem 2rem;align-items:baseline;justify-content:space-between;padding:1.1rem var(--gutter)}
+.brand{font-weight:760;font-stretch:112%;text-decoration:none;font-size:1.125rem}
+.top nav{display:flex;flex-wrap:wrap;gap:0 1.5rem}
+.top nav a{text-decoration:none;padding:.45rem 0}
+.top nav a:hover{text-decoration:underline}
+
+.price s{color:var(--soft)}
+.price b{font-weight:720}
+.price .free{color:var(--grass)}
+
+.dark{background:var(--dark);color:#fff}
+.dark a{text-decoration-color:var(--gold)}
+footer{border-top:2px solid var(--ink);margin:0 var(--gutter);padding:1.75rem 0 3rem;display:flex;flex-wrap:wrap;gap:.5rem 3rem;justify-content:space-between;font-size:.9688rem}
+footer ul{display:flex;flex-wrap:wrap;gap:0 1.5rem}
+footer li a{display:inline-block;padding:.45rem 0}
+footer p{color:var(--soft);padding:.45rem 0}
+.card{position:relative;display:flex;flex-direction:column}
+.card img{width:100%;background:var(--dark)}
+.card h3,.card h4{font-size:1.0938rem;line-height:1.25;font-weight:700;font-stretch:100%;letter-spacing:0;margin-top:.8rem}
+.card h3 a,.card h4 a{text-decoration:none}
+.card h3 a::after,.card h4 a::after{content:"";position:absolute;inset:0}
+.card:hover h3 a,.card:hover h4 a{text-decoration:underline;text-decoration-thickness:2px}
+.card h3 a:focus-visible,.card h4 a:focus-visible{outline:0}
+.card:has(h3 a:focus-visible,h4 a:focus-visible){outline:3px solid var(--ink);outline-offset:5px}
+.card .line{font-size:.9688rem;line-height:1.45;color:var(--soft);margin:.3rem 0 .4rem}
+.card .row{display:flex;flex-wrap:wrap;gap:0 1rem;align-items:baseline;justify-content:space-between;margin-top:auto}
+.card .store{position:relative;z-index:1;font-size:.9063rem;padding:.5rem 0;color:var(--soft)}
+.card .store:hover{color:var(--ink)}
+
+.crumbs{padding:.25rem var(--gutter) 0;font-size:.9375rem;color:var(--soft)}
+.crumbs ol{list-style:none;padding:0;display:flex;flex-wrap:wrap;align-items:baseline}
+.crumbs li+li::before{content:"/";margin:0 .55rem}
+.crumbs a{display:inline-block;padding:.35rem 0}
+.show{padding:.5rem var(--gutter) 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(19rem,24rem);gap:0 clamp(1.5rem,3vw,3rem);align-items:start}
+.show h1{font-size:clamp(1.8rem,1.2rem + 2vw,3rem);grid-column:1/-1;margin:.35rem 0 1.15rem;max-width:22em}
+.gallery{min-width:0}
+.stage{position:relative;background:var(--dark)}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.track li{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;aspect-ratio:16/9;display:flex}
+.track a,.track video{display:block;width:100%;height:100%}
+.track a{cursor:zoom-in}
+.track img,.track video{width:100%;height:100%;object-fit:contain}
+.track a:focus-visible{outline:4px solid var(--gold);outline-offset:-4px}
+.go-l,.go-r{width:2.75rem;height:2.75rem;flex:none;border:0;background:var(--dark);color:#fff;cursor:pointer;display:grid;place-items:center}
+.go-r{margin-left:-.45rem}
+.go-l:hover,.go-r:hover{background:var(--gold);color:var(--ink)}
+.go-l svg,.go-r svg,.big-view svg{width:1.4rem;height:1.4rem;fill:none;stroke:currentColor;stroke-width:2.5}
+.under{display:flex;align-items:center;gap:.6rem;padding:.55rem 0 .7rem;font-size:.9688rem;min-height:3.9rem}
+.under b{margin-right:auto;line-height:1.35}
+.under span{margin:0 .4rem;color:var(--soft);white-space:nowrap}
+.thumbs{display:flex;flex-wrap:wrap;gap:.45rem}
+.thumbs a{position:relative;display:block;width:6.5rem;opacity:.72}
+.thumbs a:hover,.thumbs a[aria-current]{opacity:1}
+.thumbs a[aria-current]{outline:3px solid var(--ink);outline-offset:1px}
+.thumbs img{width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--dark)}
+.thumbs .clip::after{content:"";position:absolute;left:0;bottom:0;border:.45rem solid var(--dark);border-left:.75rem solid var(--gold);border-right:.3rem solid var(--dark);background:var(--dark)}
+.buy{border-top:2px solid var(--ink);padding-top:1rem}
+.buy .what{font-size:1.125rem;line-height:1.45}
+.buy .price{font-size:1.75rem;margin:1rem 0 .1rem}
+.buy .price s{font-size:1.125rem;margin-right:.15rem}
+.buy .until{font-size:.9375rem;color:var(--soft)}
+.buy .btn{display:block;text-align:center;margin:1rem 0 .6rem;font-size:1.125rem;padding:.95rem 1.3rem}
+.buy .small{font-size:.9375rem;color:var(--soft)}
+.buy .small+.small{margin-top:.5rem}
+.buy dl{margin-top:1.15rem;border-top:1px solid #a9b6b2;padding-top:.9rem;font-size:.9688rem}
+.buy dt{font-weight:650}
+.buy dd{margin:0 0 .75rem;color:var(--soft)}
+.listen{margin:clamp(2.5rem,5vw,4rem) 0 0;padding:clamp(1.75rem,3.5vw,2.75rem) var(--gutter)}
+.listen h2{font-size:clamp(1.5rem,1.2rem + 1vw,2rem)}
+.listen ol{list-style:none;padding:0;margin-top:1.1rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(19rem,1fr));gap:0 2.5rem}
+.listen a{position:relative;height:100%;display:grid;grid-template-columns:2.75rem 1fr auto;gap:.9rem;align-items:center;padding:.7rem 0;text-decoration:none;border-bottom:1px solid var(--dark-rule)}
+.listen a::before{content:"";width:2.75rem;height:2.75rem;background:var(--gold)}
+.listen a i{position:absolute;left:1rem;top:50%;margin-top:-.55rem;border:.55rem solid transparent;border-left:.95rem solid var(--ink);border-right:0}
+.listen a:hover::before{background:#ffc25c}
+.listen a.on i{border:0;width:.8rem;height:1rem;margin-top:-.5rem;border-left:.28rem solid var(--ink);border-right:.28rem solid var(--ink)}
+.listen a::after{content:"";position:absolute;left:0;bottom:-1px;height:3px;width:calc(var(--at,0)*100%);background:var(--gold)}
+.listen time{color:var(--dark-soft);font-size:.9375rem}
+.text{padding:clamp(2.75rem,6vw,4.75rem) var(--gutter) 0;display:grid;grid-template-columns:minmax(0,1fr) minmax(19rem,24rem);gap:2.5rem clamp(2rem,5vw,5rem);align-items:start}
+.text h2{font-size:clamp(1.45rem,1.2rem + .9vw,1.95rem)}
+.intro p{font-size:1.1875rem;line-height:1.55;max-width:42rem}
+.intro p+p{margin-top:1rem}
+.inside{margin-top:clamp(2rem,4vw,3rem)}
+.inside dl{margin-top:1rem}
+.inside dl>div{display:grid;grid-template-columns:minmax(10rem,14rem) 1fr;gap:.2rem 1.75rem;border-top:1px solid #a9b6b2;padding:.85rem 0}
+.inside dt{font-weight:680}
+.inside dd{margin:0;color:var(--soft);max-width:38rem}
+.side section+section{margin-top:1.9rem}
+.side h2{font-size:1.1875rem;margin-bottom:.5rem}
+.side ul{list-style:disc;padding-left:1.1rem}
+.side li{padding:.2rem 0}
+.side li,.side p{font-size:.9688rem;color:var(--soft)}
+.end{margin-top:clamp(3rem,6vw,5rem);padding:clamp(2rem,4vw,3.25rem) var(--gutter);display:flex;flex-wrap:wrap;gap:1.25rem 3rem;align-items:center;justify-content:space-between}
+.end h2{font-size:clamp(1.45rem,1.2rem + .9vw,2rem)}
+.end .price{font-size:1.375rem;margin-top:.35rem}
+.end .price s{color:var(--dark-soft);font-size:1.0625rem}
+.end .price b,.end .price .free{color:var(--gold-text)}
+.end .acts{display:grid;gap:.6rem;justify-items:start}
+.end .acts a:last-child:not(.btn){font-size:.9375rem;color:var(--dark-soft)}
+.more{padding:clamp(2.75rem,6vw,4.5rem) var(--gutter) clamp(3rem,6vw,5rem)}
+.more h2{font-size:clamp(1.45rem,1.2rem + .9vw,1.95rem);margin-bottom:1.25rem}
+.more .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem 1.75rem;max-width:72rem}
+.big-view{border:0;padding:0;margin:0;width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;background:#12161a;color:#fff}
+.big-view[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}
+.big-view .bar{display:flex;justify-content:flex-end}
+.big-view button{border:0;background:none;color:#fff;cursor:pointer;width:3.25rem;height:3.25rem;display:grid;place-items:center}
+.big-view button:hover{background:var(--gold);color:var(--ink)}
+.big-view img{width:100%;height:100%;object-fit:contain;touch-action:pan-y pinch-zoom;-webkit-user-select:none;user-select:none}
+.big-view .foot{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.big-view .foot p{text-align:center;font-size:.9688rem;padding:.4rem 0}
+@media (max-width:64rem){
+.show{grid-template-columns:minmax(0,1fr)}
+.buy{border-top:0;padding-top:1.25rem}
+.buy .btn{max-width:26rem}
+.text{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:40rem){
+body{font-size:1rem}
+.sale{font-size:.875rem;text-wrap:balance}
+.top{padding-top:.8rem;padding-bottom:.4rem}
+.top nav{gap:0 1.25rem;font-size:.9688rem}
+.show h1{margin:.2rem 0 .85rem}
+.crumbs li:last-child{display:none}
+.stage{margin:0 calc(var(--gutter)*-1)}
+.thumbs{flex-wrap:nowrap;overflow-x:auto;margin:0 calc(var(--gutter)*-1);padding:3px var(--gutter) 6px}
+.thumbs a{flex:0 0 5.5rem}
+.buy .btn{max-width:none}
+.intro p{font-size:1.0938rem}
+.inside dl>div{grid-template-columns:1fr}
+.end .acts,.end .btn{width:100%;text-align:center;justify-items:stretch}
+.more .cards{grid-template-columns:1fr;gap:1.5rem}
+.card{display:grid;grid-template-columns:7.25rem 1fr;gap:.95rem;align-items:start}
+.card h3{margin-top:-.1rem}
+}
+@media (prefers-reduced-motion:reduce){html,.track{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#text">Skip to the description</a>
+<p class="sale" data-sale>Winter sale: 50% off every pack and the Pass until 5 January 2027, 1 pm ET.</p>
+<header class="top">
+<a class="brand" href="../../">Jason Coleman Games</a>
+<nav aria-label="Main">
+<a href="../../#products">Products</a>
+<a href="../../#pass">The Pass</a>
+<a href="../../#about">About</a>
+<a href="https://jasonc101.itch.io">itch.io store</a>
+</nav>
+</header>
+<main>
+<nav class="crumbs" aria-label="You are here"><ol><li><a href="../../">Home</a></li><li><a href="../../#3d">3D models</a></li><li aria-current="page">Beep Means You Pay</li></ol></nav>
+<article>
+<div class="show">
+<h1>Beep Means You Pay</h1>
+<section class="gallery" aria-label="Pictures">
+<div class="stage"><ul class="track">
+<li data-cap="Everybody came at once, real Godot screenshot"><a href="../../assets/p/beep-means-you-pay-godot-supermarket-game/01.webp"><img src="../../assets/p/beep-means-you-pay-godot-supermarket-game/01-m.webp" srcset="../../assets/p/beep-means-you-pay-godot-supermarket-game/01-m.webp 960w, ../../assets/p/beep-means-you-pay-godot-supermarket-game/01.webp 1600w" sizes="(max-width:64rem) 100vw, 64vw" width="1600" height="900" alt="Everybody came at once, real Godot screenshot" fetchpriority=high decoding="async"></a></li>
+<li data-cap="Somebody has to do it, real Godot screenshot"><a href="../../assets/p/beep-means-you-pay-godot-supermarket-game/02.webp"><img src="../../assets/p/beep-means-you-pay-godot-supermarket-game/02-m.webp" srcset="../../assets/p/beep-means-you-pay-godot-supermarket-game/02-m.webp 960w, ../../assets/p/beep-means-you-pay-godot-supermarket-game/02.webp 1600w" sizes="(max-width:64rem) 100vw, 64vw" width="1600" height="900" alt="Somebody has to do it, real Godot screenshot" loading=lazy decoding="async"></a></li>
+<li data-cap="Beep, real Godot screenshot"><a href="../../assets/p/beep-means-you-pay-godot-supermarket-game/03.webp"><img src="../../assets/p/beep-means-you-pay-godot-supermarket-game/03-m.webp" srcset="../../assets/p/beep-means-you-pay-godot-supermarket-game/03-m.webp 960w, ../../assets/p/beep-means-you-pay-godot-supermarket-game/03.webp 1600w" sizes="(max-width:64rem) 100vw, 64vw" width="1600" height="900" alt="Beep, real Godot screenshot" loading=lazy decoding="async"></a></li>
+<li data-cap="Flip the sign, real Godot screenshot"><a href="../../assets/p/beep-means-you-pay-godot-supermarket-game/04.webp"><img src="../../assets/p/beep-means-you-pay-godot-supermarket-game/04-m.webp" srcset="../../assets/p/beep-means-you-pay-godot-supermarket-game/04-m.webp 960w, ../../assets/p/beep-means-you-pay-godot-supermarket-game/04.webp 1600w" sizes="(max-width:64rem) 100vw, 64vw" width="1600" height="900" alt="Flip the sign, real Godot screenshot" loading=lazy decoding="async"></a></li>
+<li data-cap="Was it worth it?, real Godot screenshot"><a href="../../assets/p/beep-means-you-pay-godot-supermarket-game/05.webp"><img src="../../assets/p/beep-means-you-pay-godot-supermarket-game/05-m.webp" srcset="../../assets/p/beep-means-you-pay-godot-supermarket-game/05-m.webp 960w, ../../assets/p/beep-means-you-pay-godot-supermarket-game/05.webp 1600w" sizes="(max-width:64rem) 100vw, 64vw" width="1600" height="900" alt="Was it worth it?, real Godot screenshot" loading=lazy decoding="async"></a></li>
+<li data-cap="Ready to play, real Godot screenshot"><a href="../../assets/p/beep-means-you-pay-godot-supermarket-game/06.webp"><img src="../../assets/p/beep-means-you-pay-godot-supermarket-game/06-m.webp" srcset="../../assets/p/beep-means-you-pay-godot-supermarket-game/06-m.webp 960w, ../../assets/p/beep-means-you-pay-godot-supermarket-game/06.webp 1600w" sizes="(max-width:64rem) 100vw, 64vw" width="1600" height="900" alt="Ready to play, real Godot screenshot" loading=lazy decoding="async"></a></li>
+</ul></div>
+<p class="under"><b class="cap" aria-live="polite">Everybody came at once, real Godot screenshot</b> <span class="num">1 of 6</span></p>
+<div class="thumbs">
+<a href="../../assets/p/beep-means-you-pay-godot-supermarket-game/01.webp"><img src="../../assets/p/beep-means-you-pay-godot-supermarket-game/01-s.webp" width="208" height="117" loading="lazy" alt="Picture 1: Everybody came at once, real Godot screenshot"></a>
+<a href="../../assets/p/beep-means-you-pay-godot-supermarket-game/02.webp"><img src="../../assets/p/beep-means-you-pay-godot-supermarket-game/02-s.webp" width="208" height="117" loading="lazy" alt="Picture 2: Somebody has to do it, real Godot screenshot"></a>
+<a href="../../assets/p/beep-means-you-pay-godot-supermarket-game/03.webp"><img src="../../assets/p/beep-means-you-pay-godot-supermarket-game/03-s.webp" width="208" height="117" loading="lazy" alt="Picture 3: Beep, real Godot screenshot"></a>
+<a href="../../assets/p/beep-means-you-pay-godot-supermarket-game/04.webp"><img src="../../assets/p/beep-means-you-pay-godot-supermarket-game/04-s.webp" width="208" height="117" loading="lazy" alt="Picture 4: Flip the sign, real Godot screenshot"></a>
+<a href="../../assets/p/beep-means-you-pay-godot-supermarket-game/05.webp"><img src="../../assets/p/beep-means-you-pay-godot-supermarket-game/05-s.webp" width="208" height="117" loading="lazy" alt="Picture 5: Was it worth it?, real Godot screenshot"></a>
+<a href="../../assets/p/beep-means-you-pay-godot-supermarket-game/06.webp"><img src="../../assets/p/beep-means-you-pay-godot-supermarket-game/06-s.webp" width="208" height="117" loading="lazy" alt="Picture 6: Ready to play, real Godot screenshot"></a>
+</div>
+</section>
+<div class="buy">
+<p class="what">Flip the sign, fill the shelves and beep every last box of cereal. With full source.</p>
+<p class="price"><span data-price="beep-means-you-pay-godot-supermarket-game"><s><span class="vh">Normal price </span>$9.99</s> <b><span class="vh">Sale price </span>$4.99</b></span></p>
+<p class="until" data-sale>Winter sale, 50% off until 5 January 2027, 1 pm ET.</p>
+<a class="btn main" href="https://jasonc101.itch.io/beep-means-you-pay-godot-supermarket-game" data-link="beep-means-you-pay-godot-supermarket-game">Buy on itch.io</a>
+<p class="small">You pay and download on itch.io.</p>
+<p class="small">Also in the <a href="../all-access-pass/">All-Access Pass</a>, with all other packs.</p>
+<dl><dt>Formats</dt><dd>A project for Godot 4.5 and newer. All scripts are GDScript, all models and sounds are included.</dd></dl>
+</div>
+</div>
+
+<div class="text" id="text">
+<div>
+<div class="intro"><p>A small supermarket game, ready to play and ready to change.</p><p>Goods, prices and shelves stand in one file as plain lists. Change a price, press F5, open the store.</p></div>
+<section class="inside"><h2>What is inside</h2>
+<dl>
+<div><dt>Shelves and shoppers</dt><dd>Six kinds of shelves with the goods on them, and 12 different people who fill a basket and wait in line.</dd></div>
+<div><dt>Register and back room</dt><dd>Scan each item, take the money, get tips when you are quick, and carry boxes to the shelves.</dd></div>
+<div><dt>The rest of a game</dt><dd>Days with a receipt, savings, title, how to play, settings and 30 sounds.</dd></div>
+</dl></section>
+</div>
+<div class="side">
+<section><h2>Good for</h2><ul><li>Shop and job games</li><li>Cozy management games</li><li>Learning how customers, lines and money work</li></ul></section>
+<section><h2>Before you buy</h2><ul><li>Unzip it, open project.godot and press F5.</li><li>It is a starter with one short level, not a full-length game.</li><li>You can change it and sell your game. Do not sell the starter itself.</li><li>Code, models and texts were made with AI help.</li></ul></section>
+<section><h2>What you may do with it</h2><p>Use it in as many of your own free and paid games as you like, client work too, with no royalties. Please do not resell or share the files themselves. The licence file in the download has the exact terms. Made with AI tools, like everything I make.</p></section>
+</div>
+</div>
+<section class="end dark" aria-label="Buy Beep Means You Pay">
+<div><h2>Beep Means You Pay</h2><p class="price"><span data-price="beep-means-you-pay-godot-supermarket-game"><s><span class="vh">Normal price </span>$9.99</s> <b><span class="vh">Sale price </span>$4.99</b></span></p></div>
+<div class="acts"><a class="btn main" href="https://jasonc101.itch.io/beep-means-you-pay-godot-supermarket-game" data-link="beep-means-you-pay-godot-supermarket-game">Buy on itch.io</a><a href="../all-access-pass/">Or get every pack with the All-Access Pass</a></div>
+</section>
+</article>
+<section class="more"><h2>Goes well with it</h2>
+<ul class="cards">
+<li class="card" data-gone="low-poly-supermarket-kit" data-words="supermarket store shop grocery shelf checkout products retail tycoon interior glb godot blender unity lowpoly">
+<img src="../../assets/covers/low-poly-supermarket-kit-s.webp" srcset="../../assets/covers/low-poly-supermarket-kit-s.webp 315w, ../../assets/covers/low-poly-supermarket-kit.webp 630w" sizes="(max-width:40rem) 116px, (max-width:64rem) 30vw, (max-width:84rem) 24vw, 300px" width="630" height="500" loading="lazy" decoding="async" alt="An aisle in a low-poly supermarket">
+<div><h3><a href="../../products/low-poly-supermarket-kit/">Low-Poly Supermarket Kit</a></h3>
+<p class="line">A whole store: shelves, freezers, checkouts, carts and 40 products.</p>
+<p class="row"><span class="price" data-price="low-poly-supermarket-kit"><s><span class="vh">Normal price </span>$9.99</s> <b><span class="vh">Sale price </span>$4.99</b></span> <a class="store" href="https://jasonc101.itch.io/low-poly-supermarket-kit" data-link="low-poly-supermarket-kit" aria-label="Low-Poly Supermarket Kit on itch.io">On itch.io</a></p></div></li>
+<li class="card" data-gone="low-poly-city-people-kit" data-words="character people npc animated rigged crowd city glb godot blender unity lowpoly">
+<img src="../../assets/covers/low-poly-city-people-kit-s.webp" srcset="../../assets/covers/low-poly-city-people-kit-s.webp 315w, ../../assets/covers/low-poly-city-people-kit.webp 630w" sizes="(max-width:40rem) 116px, (max-width:64rem) 30vw, (max-width:84rem) 24vw, 300px" width="630" height="500" loading="lazy" decoding="async" alt="A crowd of low-poly people in a city street">
+<div><h3><a href="../../products/low-poly-city-people-kit/">Low-Poly City People</a></h3>
+<p class="line">24 people with 16 moves each, from the barista to the grandfather.</p>
+<p class="row"><span class="price" data-price="low-poly-city-people-kit"><s><span class="vh">Normal price </span>$9.99</s> <b><span class="vh">Sale price </span>$4.99</b></span> <a class="store" href="https://jasonc101.itch.io/low-poly-city-people-kit" data-link="low-poly-city-people-kit" aria-label="Low-Poly City People on itch.io">On itch.io</a></p></div></li>
+<li class="card" data-gone="low-poly-shops-food-trucks-kit" data-words="shop store food truck market street restaurant cafe bakery city tycoon glb godot blender unity lowpoly">
+<img src="../../assets/covers/low-poly-shops-food-trucks-kit-s.webp" srcset="../../assets/covers/low-poly-shops-food-trucks-kit-s.webp 315w, ../../assets/covers/low-poly-shops-food-trucks-kit.webp 630w" sizes="(max-width:40rem) 116px, (max-width:64rem) 30vw, (max-width:84rem) 24vw, 300px" width="630" height="500" loading="lazy" decoding="async" alt="Low-poly food trucks and shops around a plaza">
+<div><h3><a href="../../products/low-poly-shops-food-trucks-kit/">Low-Poly Shops and Food Trucks</a></h3>
+<p class="line">Nine shop fronts, six food trucks, carts and a market hall.</p>
+<p class="row"><span class="price" data-price="low-poly-shops-food-trucks-kit"><s><span class="vh">Normal price </span>$9.99</s> <b><span class="vh">Sale price </span>$4.99</b></span> <a class="store" href="https://jasonc101.itch.io/low-poly-shops-food-trucks-kit" data-link="low-poly-shops-food-trucks-kit" aria-label="Low-Poly Shops and Food Trucks on itch.io">On itch.io</a></p></div></li>
+</ul></section>
+</main>
+<footer>
+<ul>
+<li><a href="../../">All products</a></li>
+<li><a href="https://jasonc101.itch.io">itch.io store</a></li>
+<li><a href="https://www.youtube.com/@jasontvyoutube">YouTube</a></li>
+<li><a href="https://www.reddit.com/r/jasoncolemangames">Reddit</a></li>
+</ul>
+<p>&copy; 2026 Jason Coleman. Prices are in US dollars. The itch.io page always has the final price.</p>
+</footer>
+<dialog class="big-view" aria-label="Large picture">
+<div class="bar"><button type="button" class="x" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
+<img alt="">
+<div class="foot"><button type="button" class="prev" aria-label="Picture before"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg></button><p aria-live="polite"></p><button type="button" class="next" aria-label="Next picture"><svg viewBox="0 0 24 24"><path d="M9 4l8 8-8 8"/></svg></button></div>
+</dialog>
+<script type="application/json" id="cfg">{"sale":{"name":"Winter sale","percent":50,"ends":"2027-01-05T13:00:00-05:00","ends_text":"5 January 2027, 1 pm ET"},"price":{"beep-means-you-pay-godot-supermarket-game":9.99,"low-poly-supermarket-kit":9.99,"low-poly-city-people-kit":9.99,"low-poly-shops-food-trucks-kit":9.99}}</script>
+<script>
+(function(){
+var $=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s))};
+var cfg=JSON.parse(document.getElementById('cfg').textContent),sale=cfg.sale,price=cfg.price;
+var cents=function(id){return Math.round(price[id]*100)};
+var live=function(){return Date.now()<Date.parse(sale.ends)};
+var now=function(id){var c=cents(id);return live()?Math.floor(c*(100-sale.percent)/100):c};
+var money=function(c){return '$'+(c/100).toFixed(2)};
+function priceHtml(id){
+ if(!price[id])return '<b class="free">Free</b>';
+ if(!live())return '<b>'+money(cents(id))+'</b>';
+ return '<s><span class="vh">Normal price </span>'+money(cents(id))+'</s> <b><span class="vh">Sale price </span>'+money(now(id))+'</b>';
+}
+function prices(){
+ $('[data-sale]').forEach(function(x){x.hidden=!live()});
+ $('[data-price]').forEach(function(x){x.innerHTML=priceHtml(x.dataset.price)});
+ $('[data-now]').forEach(function(x){x.textContent=money(now(x.dataset.now))});
+ $('[data-sum]').forEach(function(x){x.textContent=money(x.dataset.sum.split(' ').reduce(function(a,i){return a+now(i)},0))});
+}
+/* the same data for search engines: when the sale is over, the sale offers become normal ones */
+function schema(){
+ if(live())return;
+ var el=document.getElementById('ld'),d=JSON.parse(el.textContent);
+ (function walk(x){
+  if(!x||typeof x!=='object')return;
+  if(x.sku&&x.offers&&x.offers.priceValidUntil&&price[x.sku]){x.offers.price=price[x.sku].toFixed(2);delete x.offers.priceValidUntil}
+  Object.keys(x).forEach(function(k){walk(x[k])})})(d);
+ el.textContent=JSON.stringify(d);
+}
+prices();schema();
+var left=Date.parse(sale.ends)-Date.now();
+if(left>0&&left<2e9)setTimeout(prices,left+500);
+
+/* products.json is the one place for names, links and prices */
+fetch('../../products.json',{cache:'no-cache'}).then(function(r){return r.json()}).then(function(d){
+ sale=d.sale;price={};var by={};
+ d.products.concat([d.pass]).forEach(function(p){price[p.id]=p.price;by[p.id]=p});
+ $('[data-link]').forEach(function(a){if(by[a.dataset.link])a.href=by[a.dataset.link].url});
+ $('[data-gone]').forEach(function(x){if(!by[x.dataset.gone])x.remove()});
+ prices();
+}).catch(function(){});
+
+/* gallery: works without this script by swiping, and each picture links to its large file */
+var track=document.querySelector('.track'),slides=$('.track>li'),thumbs=$('.thumbs a'),cap=document.querySelector('.cap'),num=document.querySelector('.num');
+var calm=matchMedia('(prefers-reduced-motion:reduce)').matches,at=0,started=false;
+function words(i){return slides[i].dataset.cap}
+function mark(i){
+ [i,i+1,i-1].forEach(function(n){var v=slides[n]&&slides[n].querySelector('video');if(v&&v.dataset.poster){v.poster=v.dataset.poster;v.removeAttribute('data-poster')}});
+ at=i;cap.textContent=words(i);num.textContent=(i+1)+' of '+slides.length;
+ thumbs.forEach(function(t,n){if(n===i)t.setAttribute('aria-current','true');else t.removeAttribute('aria-current')});
+ var t=thumbs[i],box=t.parentNode;if(box.scrollWidth>box.clientWidth)box.scrollTo({left:t.offsetLeft-box.clientWidth/2+t.clientWidth/2,behavior:calm?'auto':'smooth'});
+ slides.forEach(function(s,n){var v=s.querySelector('video');if(!v)return;
+  if(n===i&&!calm&&(started||i===0)){var p=v.play();if(p)p.catch(function(){})}else v.pause()});
+}
+function go(i,jump){i=(i+slides.length)%slides.length;started=true;
+ track.scrollTo({left:slides[i].offsetLeft-slides[0].offsetLeft,behavior:calm||jump||Math.abs(i-at)>1?'auto':'smooth'});if(calm||jump||Math.abs(i-at)>1)mark(i)}
+var wait;track.addEventListener('scroll',function(){clearTimeout(wait);wait=setTimeout(function(){
+ var i=Math.round(track.scrollLeft/track.clientWidth);if(i!==at){started=true;mark(i)}},90)},{passive:true});
+thumbs.forEach(function(t,i){t.addEventListener('click',function(e){e.preventDefault();go(i)})});
+if(slides.length>1){var svg=function(p){return '<svg viewBox="0 0 24 24"><path d="'+p+'"/></svg>'};
+ [['go-l','Picture before','M15 4l-8 8 8 8',-1],['go-r','Next picture','M9 4l8 8-8 8',1]].forEach(function(b){
+  var x=document.createElement('button');x.type='button';x.className=b[0];x.setAttribute('aria-label',b[1]);x.innerHTML=svg(b[2]);
+  x.onclick=function(){go(at+b[3])};document.querySelector('.under').append(x)})}
+document.querySelector('.gallery').addEventListener('keydown',function(e){
+ if(e.target.tagName==='VIDEO')return;
+ var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){e.preventDefault();go(at+d)}});
+addEventListener('resize',function(){track.scrollTo({left:at*track.clientWidth,behavior:'auto'})});
+mark(0);
+
+/* large view */
+var view=document.querySelector('.big-view'),img=view.querySelector('img'),text=view.querySelector('.foot p');
+var pics=[];slides.forEach(function(s,i){var a=s.querySelector('a');if(a)pics.push({href:a.href,alt:a.querySelector('img').alt,i:i})});
+var open=0;
+function large(n){open=(n+pics.length)%pics.length;var p=pics[open];img.src=p.href;img.alt=p.alt;text.textContent=words(p.i);
+ var after=new Image();after.src=pics[(open+1)%pics.length].href}
+if(view.showModal)pics.forEach(function(p,n){slides[p.i].querySelector('a').addEventListener('click',function(e){
+ if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();large(n);view.showModal()})});
+view.querySelector('.x').onclick=function(){view.close()};
+view.querySelector('.prev').onclick=function(){large(open-1)};
+view.querySelector('.next').onclick=function(){large(open+1)};
+view.addEventListener('keydown',function(e){if(e.key==='ArrowRight')large(open+1);if(e.key==='ArrowLeft')large(open-1)});
+view.addEventListener('close',function(){go(pics[open].i,true)});
+var x0=null,y0=0,many=false;
+img.addEventListener('touchstart',function(e){many=e.touches.length>1;x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
+img.addEventListener('touchend',function(e){if(x0===null||many||(window.visualViewport&&visualViewport.scale>1.05))return;
+ var dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;x0=null;if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.5)large(open+(dx<0?1:-1))});
+
+/* sound samples: one plays at a time */
+var sound=null,on=null;
+$('.listen a').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();
+ if(on===a){if(sound.paused)sound.play();else sound.pause();return}
+ if(sound){sound.pause();on.classList.remove('on');on.style.setProperty('--at',0)}
+ on=a;sound=new Audio(a.href);
+ sound.onplay=function(){a.classList.add('on');a.setAttribute('aria-pressed','true')};
+ sound.onpause=function(){a.classList.remove('on');a.setAttribute('aria-pressed','false')};
+ sound.ontimeupdate=function(){if(this.duration)a.style.setProperty('--at',this.currentTime/this.duration)};
+ sound.play()});a.setAttribute('role','button')});
+})();
+</script>
+</body>
+</html>
