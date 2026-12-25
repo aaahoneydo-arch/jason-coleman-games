@@ -707,6 +707,24 @@
    "name": "Farm Animals 2",
    "price": 9.99,
    "url": "https://jasonc101.itch.io/low-poly-farm-animals-2"
+  },
+  {
+   "id": "low-poly-playground-toy-room-kit",
+   "name": "Playground and Toy Room Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-playground-toy-room-kit"
+  },
+  {
+   "id": "low-poly-bakery-coffee-house-kit",
+   "name": "Bakery and Coffee House Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-bakery-coffee-house-kit"
+  },
+  {
+   "id": "low-poly-bank-office-post-kit",
+   "name": "Bank, Office and Post Office Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-bank-office-post-kit"
   }
  ]
 }
