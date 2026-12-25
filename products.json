@@ -593,6 +593,18 @@
    "name": "Low-Poly Underwater World Kit",
    "price": 9.99,
    "url": "https://jasonc101.itch.io/low-poly-underwater-world-kit"
+  },
+  {
+   "id": "low-poly-viking-village-kit",
+   "name": "Low-Poly Viking Village Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-viking-village-kit"
+  },
+  {
+   "id": "low-poly-egyptian-tomb-and-temple-kit",
+   "name": "Low-Poly Egyptian Tomb and Temple Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-egyptian-tomb-and-temple-kit"
   }
  ]
 }
