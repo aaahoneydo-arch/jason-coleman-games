@@ -725,6 +725,30 @@
    "name": "Bank, Office and Post Office Kit",
    "price": 9.99,
    "url": "https://jasonc101.itch.io/low-poly-bank-office-post-kit"
+  },
+  {
+   "id": "low-poly-fire-police-station-kit",
+   "name": "Fire and Police Station Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-fire-police-station-kit"
+  },
+  {
+   "id": "low-poly-museum-art-gallery-kit",
+   "name": "Museum and Art Gallery Kit",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/low-poly-museum-art-gallery-kit"
+  },
+  {
+   "id": "paper-plates-had-it-coming-godot-shooting-range",
+   "name": "Paper Plates Had It Coming",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/paper-plates-had-it-coming-godot-shooting-range"
+  },
+  {
+   "id": "who-ordered-the-seventh-croissant-godot-cafe-game",
+   "name": "Who Ordered the Seventh Croissant",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/who-ordered-the-seventh-croissant-godot-cafe-game"
   }
  ]
 }
