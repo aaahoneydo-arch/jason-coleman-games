@@ -641,6 +641,24 @@
    "name": "Low-Poly Gym and Sports Kit",
    "price": 9.99,
    "url": "https://jasonc101.itch.io/low-poly-gym-sports-kit"
+  },
+  {
+   "id": "burnt-toast-is-extra-godot-food-truck-game",
+   "name": "Burnt Toast Is Extra",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/burnt-toast-is-extra-godot-food-truck-game"
+  },
+  {
+   "id": "dont-spill-the-chowder-godot-boat-race",
+   "name": "Don't Spill the Chowder",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/dont-spill-the-chowder-godot-boat-race"
+  },
+  {
+   "id": "turnips-dont-pay-rent-godot-farm-game",
+   "name": "Turnips Don't Pay Rent",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/turnips-dont-pay-rent-godot-farm-game"
   }
  ]
 }
