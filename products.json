@@ -773,6 +773,36 @@
    "name": "Medieval Inn, Smithy and Market Kit",
    "price": 9.99,
    "url": "https://jasonc101.itch.io/low-poly-medieval-inn-smithy-market-kit"
+  },
+  {
+   "id": "real-time-strategy-fantasy-heroes",
+   "name": "Real Time Strategy Fantasy Heroes",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/real-time-strategy-fantasy-heroes"
+  },
+  {
+   "id": "real-time-strategy-space-command",
+   "name": "Real Time Strategy Space Command",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/real-time-strategy-space-command"
+  },
+  {
+   "id": "godot-rts-code-kit-two-complete-games",
+   "name": "Godot 4 RTS Code Kit",
+   "price": 19.99,
+   "url": "https://jasonc101.itch.io/godot-rts-code-kit-two-complete-games"
+  },
+  {
+   "id": "round-folk-animated-low-poly-characters",
+   "name": "Round Folk: 59 Animated Characters",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/round-folk-animated-low-poly-characters"
+  },
+  {
+   "id": "round-folk-villages-low-poly-buildings",
+   "name": "Round Folk Villages: 36 Buildings",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/round-folk-villages-low-poly-buildings"
   }
  ]
 }
