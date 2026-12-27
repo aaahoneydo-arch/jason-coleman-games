@@ -911,6 +911,12 @@
    "name": "Pixel Cards",
    "price": 4.99,
    "url": "https://jasonc101.itch.io/pixel-cards-tarot-dice-mahjong"
+  },
+  {
+   "id": "game-jingles",
+   "name": "Game Jingles",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/game-jingles"
   }
  ]
 }
