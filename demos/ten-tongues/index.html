@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ten Tongues: try the game chat in ten languages</title><meta name="description" content="Try it: two players, two languages, one chat. A small part of the Ten Tongues chat system for games.">
+<style>
+html,body{height:100%;margin:0}body{background:#1c2733;color:#e9eef4;font:16px/1.5 system-ui,"Noto Sans",sans-serif;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);gap:18px;padding:26px;box-sizing:border-box}
+h1{margin:0;font-size:30px;line-height:1.15}p{margin:6px 0 0;max-width:62ch;color:#aebccb}
+a{color:#f2b544}main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;min-height:0}
+@media(max-width:760px){main{grid-template-columns:minmax(0,1fr);grid-template-rows:repeat(2,minmax(0,1fr))}}
+</style>
+<header><h1>One talk, two languages</h1><p>Two players, two windows. Click the speech bubble on one side, send a ready phrase, and read it on the other side in that player's language. The gear changes language and look. This small demo has 54 of the 305 phrases. <a href="https://jasonc101.itch.io/ten-tongues-game-chat">Get the whole system</a></p></header>
+<main><div id="a"></div><div id="b"></div></main>
+<script src="tentongues.js"></script>
+<script>
+// Two windows on one page that hear each other. In your game the server does this part.
+const q = new URLSearchParams(location.search), win = [['a', 'Mira', q.get('a') || 'en', 'night'], ['b', 'Kenji', q.get('b') || 'ja', 'parchment']].map(([id, name, lang, theme]) => TenTongues.open({ parent: document.getElementById(id), demo: true, name, lang, theme, save: false }));
+let n = 0; const tell = m => win.forEach(w => w.chat.take(Object.assign({ t: 'msg', mid: 'x' + ++n, at: Math.floor(Date.now() / 1000) }, m)));
+for (const w of win) { const c = w.chat; c.demo.stop(); c.lines = []; c.demo.take = o => { const me = { ch: o.ch, from: c.me, lang: c.settings.lang, to: o.to };
+  if (o.t === 'say') tell(Object.assign(me, { text: o.text, me: o.me })); if (o.t === 'phrase') tell(Object.assign(me, { phrase: o.id, args: o.args }));
+  if (o.t === 'roll') tell(Object.assign(me, { roll: Array.from({ length: o.dice }, () => 1 + Math.floor(Math.random() * o.sides)), sides: o.sides })); return true; }; w.redraw(); }
+const talk = (i, ch, phrase, args) => tell({ ch, from: win[i].chat.me, lang: win[i].chat.settings.lang, phrase, args });
+[[0, 'party:1', 'greet.hello'], [1, 'party:1', 'group.i_tank'], [0, 'party:1', 'group.i_heal'], [1, 'party:1', 'battle.boss_in', { n: 5 }], [0, 'party:1', 'battle.red_area'], [1, 'party:1', 'battle.heal_me'], [0, 'trade', 'trade.sell', { item: 'Ember Ring' }]].forEach(x => win[0].chat.phraseById[x[2]] && talk(...x));
+</script></html>
