@@ -917,6 +917,12 @@
    "name": "Game Jingles",
    "price": 9.99,
    "url": "https://jasonc101.itch.io/game-jingles"
+  },
+  {
+   "id": "cozy-life-sounds",
+   "name": "Cozy Life Sounds",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/cozy-life-sounds"
   }
  ]
 }
