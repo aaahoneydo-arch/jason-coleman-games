@@ -923,6 +923,12 @@
    "name": "Cozy Life Sounds",
    "price": 9.99,
    "url": "https://jasonc101.itch.io/cozy-life-sounds"
+  },
+  {
+   "id": "casino-table-game-sounds",
+   "name": "Casino and Table Sounds",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/casino-table-game-sounds"
   }
  ]
 }
