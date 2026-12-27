@@ -869,6 +869,48 @@
    "name": "Armor and Hero Weapons",
    "price": 9.99,
    "url": "https://jasonc101.itch.io/armor-and-hero-weapons-3d"
+  },
+  {
+   "id": "ten-tongues-game-chat",
+   "name": "Ten Tongues Game Chat",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/ten-tongues-game-chat"
+  },
+  {
+   "id": "i-got-this-dungeon-crawler-kit",
+   "name": "I Got This! The Shattered Crown",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/i-got-this-dungeon-crawler-kit"
+  },
+  {
+   "id": "lanternhold",
+   "name": "Lanternhold",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/lanternhold"
+  },
+  {
+   "id": "cinderdeck",
+   "name": "Cinderdeck",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/cinderdeck"
+  },
+  {
+   "id": "outbreak-garrison",
+   "name": "Outbreak Garrison",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/outbreak-garrison"
+  },
+  {
+   "id": "pixel-hex-strategy-kit",
+   "name": "Hex Strategy Kit",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/pixel-hex-strategy-kit"
+  },
+  {
+   "id": "pixel-cards-tarot-dice-mahjong",
+   "name": "Pixel Cards",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/pixel-cards-tarot-dice-mahjong"
   }
  ]
 }
