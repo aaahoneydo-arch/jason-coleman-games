@@ -929,6 +929,12 @@
    "name": "Casino and Table Sounds",
    "price": 9.99,
    "url": "https://jasonc101.itch.io/casino-table-game-sounds"
+  },
+  {
+   "id": "pirate-and-sea-game-sounds",
+   "name": "Pirate and Sea Sounds",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/pirate-and-sea-game-sounds"
   }
  ]
 }
