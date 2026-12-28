@@ -971,6 +971,12 @@
    "name": "Puzzle and Mobile Game Sounds",
    "price": 9.99,
    "url": "https://jasonc101.itch.io/puzzle-mobile-game-sounds"
+  },
+  {
+   "id": "horror-game-sounds",
+   "name": "Horror Game Sounds",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/horror-game-sounds"
   }
  ]
 }
