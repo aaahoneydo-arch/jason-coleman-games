@@ -935,6 +935,12 @@
    "name": "Pirate and Sea Sounds",
    "price": 9.99,
    "url": "https://jasonc101.itch.io/pirate-and-sea-game-sounds"
+  },
+  {
+   "id": "sci-fi-game-sounds",
+   "name": "Sci-Fi Game Sounds",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/sci-fi-game-sounds"
   }
  ]
 }
