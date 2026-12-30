@@ -977,6 +977,27 @@
    "name": "Horror Game Sounds",
    "price": 9.99,
    "url": "https://jasonc101.itch.io/horror-game-sounds"
+  },
+  {
+   "id": "ashen-crypt-26-dungeon-props",
+   "name": "Ashen Crypt",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/ashen-crypt-26-dungeon-props",
+   "sale": false
+  },
+  {
+   "id": "cozy-homestead-icons-ui-crops",
+   "name": "Cozy Homestead",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/cozy-homestead-icons-ui-crops",
+   "sale": false
+  },
+  {
+   "id": "indie-game-dev-web-tools-suite-8-offline-browser-tools",
+   "name": "Indie Dev Toolbox",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/indie-game-dev-web-tools-suite-8-offline-browser-tools",
+   "sale": false
   }
  ]
 }
