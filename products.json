@@ -9,7 +9,10 @@
   "id": "pass",
   "name": "All-Access Lifetime Pass",
   "price": 59.99,
-  "url": "https://jasonc101.itch.io/all-access-lifetime-pass-every-game-kit"
+  "url": "https://jasonc101.itch.io/all-access-lifetime-pass-every-game-kit",
+  "products": 191,
+  "downloads": 36,
+  "size_gb": 23
  },
  "products": [
   {
@@ -998,6 +1001,157 @@
    "price": 9.99,
    "url": "https://jasonc101.itch.io/indie-game-dev-web-tools-suite-8-offline-browser-tools",
    "sale": false
+  },
+  {
+   "id": "book-the-quiet-ship",
+   "name": "The Quiet Ship",
+   "price": 2.99,
+   "url": "https://jasonc101.itch.io/the-quiet-ship"
+  },
+  {
+   "id": "book-by-appointment",
+   "name": "By Appointment",
+   "price": 2.99,
+   "url": "https://jasonc101.itch.io/by-appointment"
+  },
+  {
+   "id": "book-the-tyrant-in-the-box-room",
+   "name": "The Tyrant in the Box Room",
+   "price": 2.99,
+   "url": "https://jasonc101.itch.io/the-tyrant-in-the-box-room"
+  },
+  {
+   "id": "book-the-bellwether-house",
+   "name": "The Bellwether House",
+   "price": 2.99,
+   "url": "https://jasonc101.itch.io/the-bellwether-house"
+  },
+  {
+   "id": "first-person-casting-hands-4-pairs-22-movements-godot-glb",
+   "name": "First-Person Casting Hands",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/first-person-casting-hands-4-pairs-22-movements-godot-glb"
+  },
+  {
+   "id": "three-sisters-and-the-fallen-heroine",
+   "name": "Three Sisters and the Fallen Heroine",
+   "price": 14.99,
+   "url": "https://jasonc101.itch.io/three-sisters-and-the-fallen-heroine"
+  },
+  {
+   "id": "graveyard-and-ruins-3d-props",
+   "name": "Graveyard and Ruins",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/graveyard-and-ruins-3d-props"
+  },
+  {
+   "id": "forge-and-armoury-3d-props",
+   "name": "Forge and Armoury",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/forge-and-armoury-3d-props"
+  },
+  {
+   "id": "twelve-animated-bosses",
+   "name": "Twelve Animated Bosses",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/twelve-animated-bosses",
+   "sale": false
+  },
+  {
+   "id": "dark-fantasy-animated-monsters",
+   "name": "Dark Fantasy Animated Monsters",
+   "price": 14.99,
+   "url": "https://jasonc101.itch.io/dark-fantasy-animated-monsters"
+  },
+  {
+   "id": "12-spell-effects-for-godot-4",
+   "name": "12 Spell Effects for Godot 4",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/12-spell-effects-for-godot-4"
+  },
+  {
+   "id": "ghost-maker-godot4",
+   "name": "Ghost Maker for Godot 4",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/ghost-maker-godot4"
+  },
+  {
+   "id": "vehicle-and-engine-game-sounds",
+   "name": "Vehicle and Engine Sounds",
+   "price": 4.99,
+   "url": "https://jasonc101.itch.io/vehicle-and-engine-game-sounds"
+  },
+  {
+   "id": "complete-indie-audio-music-loops-225-sfx-vault",
+   "name": "Complete Indie Game Audio Vault",
+   "price": 9.99,
+   "url": "https://jasonc101.itch.io/complete-indie-audio-music-loops-225-sfx-vault"
+  },
+  {
+   "id": "velvet-hours",
+   "name": "Velvet Hours",
+   "price": 2.99,
+   "url": "https://jasonc101.itch.io/velvet-hours"
+  },
+  {
+   "id": "everybody-saw-that",
+   "name": "Everybody Saw That",
+   "price": 2.99,
+   "url": "https://jasonc101.itch.io/everybody-saw-that"
+  },
+  {
+   "id": "high-water-left-wrist",
+   "name": "High Water, Left Wrist",
+   "price": 2.99,
+   "url": "https://jasonc101.itch.io/high-water-left-wrist"
+  },
+  {
+   "id": "cut-nearly-through",
+   "name": "Cut Nearly Through",
+   "price": 2.99,
+   "url": "https://jasonc101.itch.io/cut-nearly-through"
+  },
+  {
+   "id": "static-season",
+   "name": "Static Season",
+   "price": 2.99,
+   "url": "https://jasonc101.itch.io/static-season"
+  },
+  {
+   "id": "grandma-was-right",
+   "name": "Grandma Was Right",
+   "price": 0,
+   "url": "https://jasonc101.itch.io/grandma-was-right"
+  },
+  {
+   "id": "you-died-here",
+   "name": "You Died Here",
+   "price": 0,
+   "url": "https://jasonc101.itch.io/you-died-here"
+  },
+  {
+   "id": "thirteen-to-bloom",
+   "name": "Thirteen to Bloom",
+   "price": 0,
+   "url": "https://jasonc101.itch.io/thirteen-to-bloom"
+  },
+  {
+   "id": "bone-tired",
+   "name": "Bone Tired",
+   "price": 0,
+   "url": "https://jasonc101.itch.io/bone-tired"
+  },
+  {
+   "id": "all-access-pass-catalog-browse-everything-inside-free",
+   "name": "All-Access Pass Catalog",
+   "price": 0,
+   "url": "https://jasonc101.itch.io/all-access-pass-catalog-browse-everything-inside-free"
+  },
+  {
+   "id": "free-starter-pack-and-requests",
+   "name": "Free Starter Pack and Pack Requests",
+   "price": 0,
+   "url": "https://jasonc101.itch.io/free-starter-pack-and-requests"
   }
  ]
 }

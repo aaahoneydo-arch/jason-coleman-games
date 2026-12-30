@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
-"""Add new products to the site: python3 tools/add_product.py path/to/new.jsonl
-One JSON object per line; picture paths are relative to the .jsonl file. See README.md."""
+"""Add new products to the site: python3 tools/add_product.py [--pass P,D,G] [path/to/new.jsonl]
+One JSON object per line; picture paths are relative to the .jsonl file.
+--pass is what the All-Access Pass page on itch.io says today: products, downloads, size in GB.
+Without it the script asks. See README.md."""
 import datetime, html, json, pathlib, re, sys
 from PIL import Image, ImageOps
 
@@ -66,10 +68,11 @@ def front_card(p, data):
 
 def related_card(front, slug):
     """Turn a front page card into a "Goes well with it" card for a product page."""
-    m = re.search(rf'<li class="card" data-gone="[^"]*"[^>]*>(?:(?!</li>).)*?href="products/{re.escape(slug)}/".*?</li>', front, re.S)
+    m = re.search(rf'<li class="card" data-gone="[^"]*"[^>]*>(?:(?!</li>).)*?href="(?:products|books)/{re.escape(slug)}/".*?</li>', front, re.S)
     if not m:
         sys.exit(f'related product not on the front page: {slug}')
-    c = m.group(0).replace('assets/covers/', '../../assets/covers/').replace('href="products/', 'href="../../products/')
+    c = m.group(0).replace('assets/covers/', '../../assets/covers/')
+    c = re.sub(r'href="(products|books)/', r'href="../../\1/', c)
     return c.replace('<h4>', '<h3>').replace('</h4>', '</h3>')
 
 def product_page(p, data, front, group_name):
@@ -101,11 +104,17 @@ def product_page(p, data, front, group_name):
         f'<a href="{shot(i)}"><img src="{shot(i,"-s")}" width="208" height="117" loading="lazy" alt="Picture {i}: {esc(x["caption"])}"></a>\n'
         for i, x in enumerate(pics, 1))
     price = price_html(dict(p, id=s), data)
-    until = '' if p.get('sale') is False else f'<p class="until" data-sale>Winter sale, 50% off until {data["sale"]["ends_text"]}.</p>\n'
-    buy = f'<a class="btn main" href="{p["url"]}" data-link="{s}">Buy on itch.io</a>'
+    until = '' if p.get('sale') is False or not p['price'] else f'<p class="until" data-sale>Winter sale, 50% off until {data["sale"]["ends_text"]}.</p>\n'
+    button = esc(p.get('button', 'Buy on itch.io'))
+    buy = f'<a class="btn main" href="{p["url"]}" data-link="{s}">{button}</a>'
+    pay = esc(p.get('pay', 'You pay and download on itch.io.'))
+    in_pass = p.get('pass', True)
+    pass_line = '<p class="small">Also in the <a href="../all-access-pass/">All-Access Pass</a>, with all other packs.</p>\n' if in_pass else ''
+    pass_link = '<a href="../all-access-pass/">Or get every pack with the All-Access Pass</a>' if in_pass else ''
     ul = lambda xs: '<ul>' + ''.join(f'<li>{esc(x)}</li>' for x in xs) + '</ul>'
-    prices = {r: next((x['price'] for x in data['products'] if x['id'] == r), None)
-              for r in re.findall(r'data-price="([^"]+)"', ''.join(related_card(front, r) for r in p['related']))}
+    # the page's own price and those of the related cards, for the sale script before products.json arrives
+    ids = [s] + re.findall(r'data-price="([^"]+)"', ''.join(related_card(front, r) for r in p['related']))
+    prices = {r: next((x['price'] for x in data['products'] if x['id'] == r), None) for r in ids}
     cfg = compact({'sale': data['sale'], 'price': prices})
     tail = t[t.index('<footer>'):]
     tail = re.sub(r'(<script type="application/json" id="cfg">).*?(</script>)', lambda m: m.group(1) + cfg + m.group(2), tail, flags=re.S)
@@ -125,9 +134,8 @@ def product_page(p, data, front, group_name):
 <p class="what">{desc}</p>
 <p class="price">{price}</p>
 {until}{buy}
-<p class="small">You pay and download on itch.io.</p>
-<p class="small">Also in the <a href="../all-access-pass/">All-Access Pass</a>, with all other packs.</p>
-<dl><dt>Formats</dt><dd>{esc(p["formats"])}</dd></dl>
+<p class="small">{pay}</p>
+{pass_line}<dl><dt>Formats</dt><dd>{esc(p["formats"])}</dd></dl>
 </div>
 </div>
 
@@ -146,7 +154,7 @@ def product_page(p, data, front, group_name):
 </div>
 <section class="end dark" aria-label="Buy {name}">
 <div><h2>{name}</h2><p class="price">{price}</p></div>
-<div class="acts">{buy}<a href="../all-access-pass/">Or get every pack with the All-Access Pass</a></div>
+<div class="acts">{buy}{pass_link}</div>
 </section>
 </article>
 <section class="more"><h2>Goes well with it</h2>
@@ -165,6 +173,47 @@ def recount(front):
     front = re.sub(r'(data-g="([a-z0-9]+)">[^<]*<span>)\d+', lambda m: m.group(1) + str(per[m.group(2)]), front)
     front = re.sub(r'(data-g="">All <span>)\d+', lambda m: m.group(1) + str(total), front)
     return re.sub(r'Search all \d+ pages', f'Search all {total} pages', front), total, per
+
+def set_cfg(page, slug, price):
+    m = re.search(r'(<script type="application/json" id="cfg">)(.*?)(</script>)', page, re.S)
+    cfg = json.loads(m.group(2))
+    cfg['price'][slug] = price
+    return page[:m.start(2)] + compact(cfg) + page[m.end(2):]
+
+def pass_numbers(given):
+    """The three numbers of the All-Access Pass: one entry in products.json, written into the pages from there."""
+    data = json.loads(read('products.json'))
+    old = data['pass']
+    keys = (('products', 'products'), ('downloads', 'downloads'), ('size_gb', 'size in GB'))
+    if given:
+        new = [int(x) for x in given.split(',')]
+        if len(new) != 3:
+            sys.exit('--pass wants three numbers: products,downloads,GB')
+    elif sys.stdin.isatty():
+        print(f'All-Access Pass numbers, as {old["url"]} says today (Enter keeps the old one).')
+        new = [int(input(f'  {label} [{old.get(k, "")}]: ').strip() or old.get(k)) for k, label in keys]
+    else:
+        sys.exit('give the Pass numbers: --pass products,downloads,GB (see the Pass page on itch.io)')
+    n, d, g = new
+    edits = {
+        'index.html': [(r'It is a big library[:,] (?:[\d,]+ products, )?about \d+ GB in \d+ downloads\.',
+                        f'It is a big library: {n} products, about {g} GB in {d} downloads.')],
+        'products/all-access-pass/index.html': [
+            (r'\d+ downloads, \d+ GB\.', f'{d} downloads, {g} GB.'),
+            (r'(?:[\d,]+ products in )?\d+ downloads, about \d+ GB together', f'{n} products in {d} downloads, about {g} GB together')]}
+    done = {}
+    for path, pairs in edits.items():
+        page = read(path)
+        for pattern, text in pairs:
+            page, count = re.subn(pattern, text, page)
+            if not count:
+                sys.exit(f'{path}: the Pass sentence was not found, nothing written ({pattern})')
+        done[path] = page
+    for path, page in done.items():
+        write(path, page)
+    old.update(products=n, downloads=d, size_gb=g)
+    write('products.json', json.dumps(data, ensure_ascii=False, indent=1))
+    print(f'Pass: {n} products, {d} downloads, {g} GB')
 
 def add(p, base):
     data = json.loads(read('products.json'))
@@ -192,6 +241,8 @@ def add(p, base):
         'brand': {'@type': 'Brand', 'name': 'Jason Coleman Games'}, 'offers': ld_offer(p, p['url'], data)}})
     lst['numberOfItems'] = len(lst['itemListElement'])
     front = front[:m.start(2)] + compact(ld) + front[m.end(2):]
+    if p.get('sale') is not False and p['price']:
+        front = set_cfg(front, s, p['price'])
     front, total, per = recount(front)
     write('index.html', front)
 
@@ -207,7 +258,14 @@ def add(p, base):
     print(f'added {s}: {total} cards on the front page, {per}')
 
 if __name__ == '__main__':
-    src = pathlib.Path(sys.argv[1]).resolve()
-    for line in src.read_text(encoding='utf-8').splitlines():
-        if line.strip():
-            add(json.loads(line), src.parent)
+    args = sys.argv[1:]
+    given = None
+    if '--pass' in args:
+        i = args.index('--pass')
+        given, args = args[i + 1], args[:i] + args[i + 2:]
+    pass_numbers(given)
+    if args:
+        src = pathlib.Path(args[0]).resolve()
+        for line in src.read_text(encoding='utf-8').splitlines():
+            if line.strip():
+                add(json.loads(line), src.parent)
